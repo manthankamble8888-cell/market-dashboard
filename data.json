@@ -65,9 +65,9 @@
     "error": "single positional indexer is out-of-bounds"
   },
   "USD/INR": {
-    "price": 92.99,
-    "change": 0.54,
-    "pct": 0.58
+    "price": 92.98,
+    "change": 0.53,
+    "pct": 0.57
   },
   "Dollar Index": {
     "error": "single positional indexer is out-of-bounds"
@@ -77,6 +77,47 @@
     "change": 0.09,
     "pct": 1.82
   },
-  "news": [],
-  "last_updated": "2026-11-29 13:59 UTC"
+  "news": [
+    {
+      "title": "Foreign investors pump Rs 45,960 crore this week in Indian stock market - DD News",
+      "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOdzVHN1dhSkkyNW9iOUctSGxsbVZWZVkydGdrQklrTGNmWk10dHhHV21pdUZzUS1pNWJJbFBqbzdfVGVEZFRyc2JoY1RFM2xmYnBDekF0WndpUk9oQWtjeXI5ZkR5cGhVUEhkdk5zNXJCWHNJRDJvUXIyLWlOd0p2cEJDTDVVRUpYOVl3RWF1ekdYUm5yaHJncnJ0ajU?oc=5",
+      "published": "Sun, 29 Nov 2026 03:48:41 GMT"
+    },
+    {
+      "title": "Reforms to Expand Foreign Participation in G-Secs - pib.gov.in",
+      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9lUDRBaE03QUhlNGJpR2xmUDBPejBuaXc0MUt3emJEeDlENmxVQy1EdUdVa3VRb0RRTEJyRlROVGZ0ZlZYcjEtUnB4RDAxS0p1MzVvUG4xd3lSbks4WXVLRHo3ZkxSSHRTaVYxc0pmMXhNbjNnLXhN?oc=5",
+      "published": "Sat, 28 Nov 2026 15:02:51 GMT"
+    },
+    {
+      "title": "Options Show Skepticism in World\u2019s Best Stock Market This Month - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNM1BnbXdsa0tWQmtrd19rdE5fYUtTWVJ2NUpDYWR6UUIxeWZ1Y1I4bFBJZHR3dmZEUC11U2FiXzRSZVJZd0U4cjBXTENDdUhHRFFrT0ZNQi1EZHNYS1NweFRxUEdaNGVYbnNrZlhLS2VKVjdfUjhyUXBOaVZSbURVUmxyM3BRMUtCcjIzR2QxVVhHZ2otVWtiUWdta19OQm1fbDhHSGlhOEplOC02eXd4aGZNY1c?oc=5",
+      "published": "Sun, 29 Nov 2026 01:00:00 GMT"
+    },
+    {
+      "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+      "published": "Fri, 27 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "India has world's most vibrant capital market after US, says Jefferies report - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxPYU1DaXFoVW5EendyU0xEdTdLRWlQNmlfU28zbVpraFJ2M0R6cjJiUFh3WnFsSXF3TTBxVUdvTndmMzlpNkVlRDdPaC1KM0Z1ZS1OY0o4RDlMLXNVMndoemlmMW5YVy1JUzBRdUpBX1FEZWVpSlJTaVh2YWNSb0Z2NzNVSlVqeWpJMlpCZzB0bEFyalU5d0dyOFE3Slpobi1nWGE1N0R3MXZOTmt0czVZNjdIR3lrRmhUWVY3WUdOMDFlcElXTXlOTlNZY1VfbjViaS1GV2lNMlBhZVdpTUNVREJBRVpyS1pXTW10Z0ZUX3VJMlHSAfgBQVVfeXFMUC1OZ201M0FPRE96dEViZVEzdnJMMGxMRTRQVUlHb0lXNjRMUXVLT3JCbXVBeVY5VV9EeENPb2NGU3FDeEpGN2oyUVIwaUFmdzEyRlZoaVU1WU9EMVBMWGxMTjVDM3FIRzh0RGM2aV9kQmJOT0txTjlMRFI5Q0Jtd05YZzBTMXZpWXRUejlYVHdQUEdQMXY5MEpRQkYtSlVSWURZa1hTSC13ZHdPTnNhUmZEeTIwSTBYYklLVjl3UHBmWUtfekpmenlfaVVyTnRuMllKb1k2YXExejZxVi1tM01aSzlrVlk0QjhLa0M4SlNVM29lblhnSEk?oc=5",
+      "published": "Sun, 29 Nov 2026 07:43:00 GMT"
+    },
+    {
+      "title": "Record foreign inflows fuel Indian stocks' November surge - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQYjRGMFN3SE5Vdklnd2tiZHp6NUdkNWpNU3pDRHNyZXczNnRKWVMyNnJTVGhBYWwzOWltcC1xMHZrd09Vc0htZlRoNVNLSjFMWmJRUWlkdWZka1NwdTY0Nmlid3dncHF3ZUhEVDlRRHFmWVRUWXBhb0ttVlpZQ0ZXZjJzYUJKeTU2RFRYSER6TGZqOExoZFpfTWhDckRXS3NHNHctNXNWQQ?oc=5",
+      "published": "Mon, 16 Nov 2026 08:00:00 GMT"
+    },
+    {
+      "title": "FPIs make record Rs 1.54 lakh cr investment in Indian equities in Nov - Asia Insurance Post",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1BZ3BOaGRZUUgxUkZrOVp2LXgtanpIVlF6bHlwblJLTlVYZDUyQUFGY2FGdzlPaG1sRmtRdmRETjdacjRCdmZSMnhJOGRQaWczb0ZXNGNEUQ?oc=5",
+      "published": "Sun, 29 Nov 2026 12:47:02 GMT"
+    },
+    {
+      "title": "India stands as world\u2019s most vibrant capital market after US: Jefferies - BusinessLine",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPX0pwVzdDQjlUem00V0pIdndvdFFUXzZnTS05NXNqMUUtUWJJZHQxZXpLYms1YlZ4b1Jtd2l6eGg0djlyb09vYjdLOXJxZ0w3aml6RWJIdTAxVFFuS0NEejlZUzgycHEzWU4zYUJlTEtIYm9DeHIzdW51QlNKQ092aGZXdXhwMjcxQUlvNHdjeHZ1MkUtelBlbVJUVUNTeGphdW1WVDBuN2NwdkxHaUs5MXZwNmZVZEViZzVTclJxWXV4akp5SDlja3lmdDBFUDTSAdYBQVVfeXFMUGpXVjVpSlN3QnhIcWJLZklWbFN4TnRldU9Jb2FwblhZRm9kV19MMHJQYzZGcFF6eXdkeHhxRTNPR2ttLThqVG5OckJkVWUyQW83dEFFUTdYSzFMRFctRDY0ak53Y2NtOHlhNzFSZXIxSmt1T2MwYnlTeGRYcXRjdVBsNE1jX1FRZDR1VVJlOVZsZF9uV0VZbldRajMyQThNY3VNTXNBR21BR3k4Sy1GN2JYSUJRYXozSm1WcE9lT0h3b19GNnNxLTAwV1VYNTRzU0hDa1dDUQ?oc=5",
+      "published": "Sun, 29 Nov 2026 07:03:50 GMT"
+    }
+  ],
+  "last_updated": "2026-11-29 21:37 UTC"
 }
