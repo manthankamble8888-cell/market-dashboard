@@ -53,24 +53,16 @@
     "pct": 2.11
   },
   "Crude Oil (Brent)": {
-    "price": 95.44,
-    "change": 0.83,
-    "pct": 0.88
+    "error": "single positional indexer is out-of-bounds"
   },
   "Crude Oil (WTI)": {
-    "price": 83.08,
-    "change": -0.6,
-    "pct": -0.72
+    "error": "single positional indexer is out-of-bounds"
   },
   "Gold": {
-    "price": 3639.6,
-    "change": 103.8,
-    "pct": 2.94
+    "error": "single positional indexer is out-of-bounds"
   },
   "Silver": {
-    "price": 43.17,
-    "change": 3.12,
-    "pct": 7.78
+    "error": "single positional indexer is out-of-bounds"
   },
   "USD/INR": {
     "price": 92.99,
@@ -78,9 +70,7 @@
     "pct": 0.58
   },
   "Dollar Index": {
-    "price": 104.01,
-    "change": 0.34,
-    "pct": 0.33
+    "error": "single positional indexer is out-of-bounds"
   },
   "US 10Y Yield": {
     "price": 4.94,
@@ -88,5 +78,5 @@
     "pct": 1.82
   },
   "news": [],
-  "last_updated": "2026-11-29 04:58 UTC"
+  "last_updated": "2026-11-29 13:59 UTC"
 }
