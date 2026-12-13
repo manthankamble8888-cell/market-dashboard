@@ -53,24 +53,16 @@
     "pct": -0.88
   },
   "Crude Oil (Brent)": {
-    "price": 84.77,
-    "change": -5.41,
-    "pct": -6.0
+    "error": "single positional indexer is out-of-bounds"
   },
   "Crude Oil (WTI)": {
-    "price": 77.2,
-    "change": -4.71,
-    "pct": -5.75
+    "error": "single positional indexer is out-of-bounds"
   },
   "Gold": {
-    "price": 3743.7,
-    "change": -2.1,
-    "pct": -0.06
+    "error": "single positional indexer is out-of-bounds"
   },
   "Silver": {
-    "price": 43.29,
-    "change": -0.61,
-    "pct": -1.39
+    "error": "single positional indexer is out-of-bounds"
   },
   "USD/INR": {
     "price": 92.42,
@@ -78,9 +70,7 @@
     "pct": -0.35
   },
   "Dollar Index": {
-    "price": 105.51,
-    "change": -0.16,
-    "pct": -0.15
+    "error": "single positional indexer is out-of-bounds"
   },
   "US 10Y Yield": {
     "price": 4.88,
@@ -89,9 +79,9 @@
   },
   "news": [
     {
-      "title": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
-      "published": "Sat, 12 Dec 2026 01:28:37 GMT"
+      "title": "India\u2019s $814 billion stock market rebound faces major tests in 2027 - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzB1WXNoQ0NONVo5dVZWY1JadG5lbU5WZGM1OXAyc3gxRWFVcktUbTlIak96eEd4QnVrU015NDU0M21kbENtZ0hWMmRHbGlKT1hQQ2NTZ2Z4aGhGRTlESW93a2xXVEk3RElBVG5RcXM0Z3NFTjhGS3FENk0zSjhoZ19KcDFUOXhJNUZVck52T09QTS0wb2dDSlViTQ?oc=5",
+      "published": "Sun, 13 Dec 2026 05:02:00 GMT"
     },
     {
       "title": "Indian stock markets fall due to rising tensions in the Middle East - DD News",
@@ -104,6 +94,11 @@
       "published": "Fri, 11 Dec 2026 07:02:01 GMT"
     },
     {
+      "title": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPSFhuSkJiQ1p6aHRjNlNGeERnd1dVTlB1S1V3YTE1aDFLdjl0VHBSVkRneGdaVzUtVjZzSzRIVVB0OXhsVlFhbDY5dW54cTdjRTk2SlhJbUhYcDZtcDFobzNXZGl1S3FUMlFzZ2RmRmZKZjNhajRrUkdIV0ViNnI0Nw?oc=5",
+      "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+    },
+    {
       "title": "Why Indian Stocks May Help Diversify Global Portfolios in 2027 - Goldman Sachs",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQclFiSFRyOUJfVDZ6TnJXSl83VUJGcmZCWkM4TmszNFlMcDFrRWJ6aEpKU05UdWtOQlEzcnZ2eTFOa1V0MUVpd3VSZ1RXQm9qV1MtelpuSXRPNEVvLWJtS3lYT19LV0s1N3JRZ21Gc2NZeGhzTzBMSzMzd0xQRXB5Z2dmaGVpeXhOT0VMXzEtLS1CQnZuckw4SXk4dnB2OFRpY0Q3OHNDSGoxWmo4WHc?oc=5",
       "published": "Thu, 03 Dec 2026 08:00:00 GMT"
@@ -114,20 +109,15 @@
       "published": "Thu, 10 Dec 2026 07:33:59 GMT"
     },
     {
-      "title": "Weekly Review: Global equity markets under pressure, India holds firm on domestic buying - The New Indian Express",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOSmZaN1RLRXJ2WE1pVDNYdVRLd295WmdFYVF5RG9MSExJRFR6aEdCM29GQkV0bVRnVFNuZVVHN2cySXVaNmp3b3FOeS1BVUMyTHNCeDQwbzdYd01XX0hoMlh3YzhkSmdXQWs2WmlfdkdDTGoxUjlSdHpVUlR6UHViWnRUdTVCcHVMemFKT3F0VVVmQk9pWTY3VUN5MF9sRlNNcE8zbElqQUtSN2RsWFBBcDVDZENkdlh5WjdWQzBTMGtWMUdac3dFdHVCSmlYNHN3UDdoX3RzY9IB5AFBVV95cUxNeHpjaEZERmx6UDlkNkFLTnJ1eDVnVXJCMkc5Z04yRFg5RFV5X2dpTWJRZWJiOWlhSDM0YzZONGo2ZW1udjlNb3hoRWhIMzVDRjFNSW1FVE85OVZFYVB3aEIyMUlWWFFfWHBVcC1BSTBFYkZBRXBhblBsVWtkN2dRM0h4N3I0TGdybW9kYkN4azhYX2Uzd216NmdLSHlnMmV0U2dmQlZKcDJqLVpSMmlveUxPQklyN2ViR0t2WEtTSnNEQWxJZ2daU05vWEdWeFV4SUhxUkRLQ3ljZFFGdVZpVlJyVnU?oc=5",
-      "published": "Sat, 12 Dec 2026 11:44:35 GMT"
+      "title": "India\u2019s $814 Billion Comeback Faces a Test Beyond AI in 2027 - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUIzcUZxWXNvOFN0YWJlamljUjhOTXQ3SlV5SUZXZUp0WWFMVllLQmFOaXZaRWRsTDA3MVQxZ0E2dmJEeWlVaFZIRzd5VTNXa3VsYlZUTDdTbXpkOVl5SlY5U2FiX3dJMWQwWEhXNVR6d3ZCcm5EcTNwSWJoSzc5RF83VkF0MkI2TDdGbUhRWmRqNTQ1TXhra2dUbEFQT2pKRmRJT3NZNGkzQ3V2ZHJJ?oc=5",
+      "published": "Sun, 13 Dec 2026 02:00:00 GMT"
     },
     {
-      "title": "Sensex jumps 800 points: 3 reasons why stock market is rising today - India Today",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaDBkUUczUmNpb3IwMUI1N1Q3U09QYklOcEE2UEtKbFlWck54NGhpSTI5SWRkeUFlWGpMcEk1RWpXVS1XVHBDVmVmUFEtVUpXbTR4M1I0QWFBTmUyZmhWQnRRMTFOOXNnOHR0Z0xaWXNPWDJ5aUpfc05yVE1uSmcwX3RBTjdSUm9vNjBXVUlUN2MyUUR0cTV6SUZNaFRBclpNR0k4Rkw0dWV4eVhqWWdsVWtVVkVKLW5CRmNrUU04TXBUWkxCckZxcXFzcFFLb3JuaEx1cXV2NkJIMXc1XzJpUVZXc0ZuajDSAewBQVVfeXFMTTFXRHR0T3Vwem1UNlM5NzM3ZUVtQ1ZfT05uakNzQUVKZ1VyQWRHNlo4Z1NVUFY3V1RrTDlEaUhSVFd5TnI3RnVDZTFXUGpNczJuRXpFTHU0bm1MMkZoYXFYRURhMUY0aWQxUU1fR0ZwZlZ0SlVpYWtLSGFQMm51OFowNVZod1U3VGl3cFNiWEtkZXlUcC1zQ0IwWmZmcjlZcGlJNlVNTWt4OGxQYndSTWRHUkxfdmhwRWpzbEppQTBEVkd5N1lZVkFmS3BBTlRCdm5ZYjNmX3hFaVo0YU54X202TldFS1ZyY3VoUGw?oc=5",
-      "published": "Fri, 11 Dec 2026 08:59:17 GMT"
-    },
-    {
-      "title": "Stock market outlook today, 10 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNVDRwcHRvZ2FTdXE2LWhSMU1ZbkMtOHlRMmRuOW8xeWJqc2lvczkyMXZCWmhXNW1nMGY3TFJIcUUwUElMR3psRFhxTUhFdzRiT0w4NVNRVkxsSWpYMDdGMXpxa3FLR25FMk41Sm1telczYzk1dEsycm9tSE9ybnNDdEMwazhnUE9RMkV6dlVSaUdQbHZoMDk4ZVZsVEw1Y2hQN3RzZTlWbUpjWVNqY3MwX25nTExtQjNRcVJqTU44U1hrRHhQSzlOa01DcVlqTUJsOE90VGMycFBpU0p1QzR2LVBUVk9RRWlpdHNOOGZobkVrNF9zcHdNZnlDTHl4SXJwekZpaXViWHlVUdIBjwJBVV95cUxQeHNfU3FLRVVYNC1kOXhpemd2UTgzQTNoUzNwc0RZNDF5WVF5NmQtV3dadDhUamt5aTJ0NElmMmZ3anRhbTNVcy1jb0xVVmE0Z2lyNm9TZm43QlpUd25laHNZeG4wX1R4dXpFWGtFWlVTTFNKN1d0dDE3VjR5MExGSmNoZHV2V1dUb2FPSDZvSWR1Z2xTanNkNUpFLWFCTF9LQ1E5NnBkb0daWFQ1X1E2TEZuZk1LclU0UExFSkVHblczdTZ0VkpyczZSZ2RLWUdLdkV1ZjRRSUN0ZGRwUXBhS2xvSXF5Z08yRVlaM2tPM29KLU1jcWhLeFlOOWFTc3AtRmhkUGRWWFg1WWY1UVow?oc=5",
-      "published": "Thu, 10 Dec 2026 01:10:26 GMT"
+      "title": "India\u2019s $814 billion stock market rebound faces major tests in 2027 - Investing.com",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQekRZd0xBZWxXbTRTaXVuRWRRMGdvWVhNZTVXUExLVDF6azJ3UTgyMklmWEdoUklTMTNxajExRndWZ0VNYUo1ZWwtZDAxS3p6Mk9kSU9fcGpNaWg1UWtvby1OZkJJMHZiN2FnX01OTVAzdGVHQlo1cFhNR1lfTUtncDdHeTZaVHhBRnAtTkN3S3FlczNWZk11YVZ0RUhmQVhKMjVXV21NbjNRakRxQzMxblFjZF90YTRGWW05LVdrNA?oc=5",
+      "published": "Sun, 13 Dec 2026 04:35:58 GMT"
     }
   ],
-  "last_updated": "2026-12-12 18:41 UTC"
+  "last_updated": "2026-12-13 07:44 UTC"
 }
