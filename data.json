@@ -53,24 +53,34 @@
     "pct": -0.88
   },
   "Crude Oil (Brent)": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 83.04,
+    "change": -1.73,
+    "pct": -2.04
   },
   "Crude Oil (WTI)": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 77.2,
+    "change": 0.0,
+    "pct": 0.0
   },
   "Gold": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 3743.7,
+    "change": 0.0,
+    "pct": 0.0
   },
   "Silver": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 43.68,
+    "change": 0.39,
+    "pct": 0.9
   },
   "USD/INR": {
-    "price": 92.42,
-    "change": -0.33,
-    "pct": -0.35
+    "price": 92.32,
+    "change": -0.43,
+    "pct": -0.46
   },
   "Dollar Index": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 105.48,
+    "change": -0.03,
+    "pct": -0.03
   },
   "US 10Y Yield": {
     "price": 4.88,
@@ -79,19 +89,9 @@
   },
   "news": [
     {
-      "title": "India\u2019s $814 billion stock market rebound faces major tests in 2027 - Yahoo Finance",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOSzB1WXNoQ0NONVo5dVZWY1JadG5lbU5WZGM1OXAyc3gxRWFVcktUbTlIak96eEd4QnVrU015NDU0M21kbENtZ0hWMmRHbGlKT1hQQ2NTZ2Z4aGhGRTlESW93a2xXVEk3RElBVG5RcXM0Z3NFTjhGS3FENk0zSjhoZ19KcDFUOXhJNUZVck52T09QTS0wb2dDSlViTQ?oc=5",
-      "published": "Sun, 13 Dec 2026 05:02:00 GMT"
-    },
-    {
       "title": "Indian stock markets fall due to rising tensions in the Middle East - DD News",
       "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOLWcwRTVyZVl3YU9jUnAwVGEtSWhQZUJlUEJYSGZvanhNQ2d4UFV3N2wtaDRLVnM4M01DTGxlSHUtdng1QXpJQXhjS1Rsb1l3dl9XM21tVVdmT0NfdGpWdXN1dmMzeklYMEVBU0R2dVkxVldFOFNuUGN2aWRCR3E4a0JKLVpPYkdhWGpRYXJ2alFKSTFDUmh4eG5QaWxMQktXQ1ZpT29HM3VBVjRWZW9ZZE1xLVVyX1BpQTEyZVozSEkzRkxOQUtZUHAyMjgxenMzM2pB?oc=5",
       "published": "Thu, 10 Dec 2026 09:58:28 GMT"
-    },
-    {
-      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hakNxOUc4alJpRldyOHFHVDZlMktCNlM1SnNLME14YTVSRFhtbktRYnljUzNGVTQwNmIwdkw1Y0twaW1PTTdmTmRrTVFKZUJKakh6S2Y2RW9Ob0xJV1lmbTlaa3R1WlVIQ1VGZk43UV95cDRSMUJfSHJ30gF_QVVfeXFMTW8zY05sOVRhdV9UTlZXcHgwZm51NnBaOURzZGtNS1FwSmd4aGF2OHBBcFZXalBFVXdGVnc3cEFIellkQXBmODFCYUEwVFlYQlFOODFiM0ZBN1FiTWhudXFGc2h0S00wQXhDeVVoRTZIZEdvT2d5TXdWSUVjb2VuOA?oc=5",
-      "published": "Fri, 11 Dec 2026 07:02:01 GMT"
     },
     {
       "title": "Why Is the Stock Market Up Today? BSE Sensex Soars Over 700 Points; Nifty Over 25,900 - Kotak Neo",
@@ -99,25 +99,35 @@
       "published": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
+      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hakNxOUc4alJpRldyOHFHVDZlMktCNlM1SnNLME14YTVSRFhtbktRYnljUzNGVTQwNmIwdkw1Y0twaW1PTTdmTmRrTVFKZUJKakh6S2Y2RW9Ob0xJV1lmbTlaa3R1WlVIQ1VGZk43UV95cDRSMUJfSHJ30gF_QVVfeXFMTW8zY05sOVRhdV9UTlZXcHgwZm51NnBaOURzZGtNS1FwSmd4aGF2OHBBcFZXalBFVXdGVnc3cEFIellkQXBmODFCYUEwVFlYQlFOODFiM0ZBN1FiTWhudXFGc2h0S00wQXhDeVVoRTZIZEdvT2d5TXdWSUVjb2VuOA?oc=5",
+      "published": "Fri, 11 Dec 2026 07:02:01 GMT"
+    },
+    {
       "title": "Why Indian Stocks May Help Diversify Global Portfolios in 2027 - Goldman Sachs",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQclFiSFRyOUJfVDZ6TnJXSl83VUJGcmZCWkM4TmszNFlMcDFrRWJ6aEpKU05UdWtOQlEzcnZ2eTFOa1V0MUVpd3VSZ1RXQm9qV1MtelpuSXRPNEVvLWJtS3lYT19LV0s1N3JRZ21Gc2NZeGhzTzBMSzMzd0xQRXB5Z2dmaGVpeXhOT0VMXzEtLS1CQnZuckw4SXk4dnB2OFRpY0Q3OHNDSGoxWmo4WHc?oc=5",
       "published": "Thu, 03 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "India equity fund flows slump to 42-month low as November rally spurs profit taking - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxObHQxMnRaeXJybGpJeUxIc3lRMzM1WWVUSDBDUXY5Rk16a1VqYVJmVFlFTUJSM1NjTDhkNjUtTWM1WlpvQjlXZ1dGOEIxODlLdXpsS0NzbE5ISDhlOGxwTDdXSzdKQ3k2N01vbjYyWFVsV1JzQ1NRR0JYbHJHN1dlc3JtN3lSbi1kdE9aN2RWSXFDUDJBOUItcGZDb19ENEdxM2cwNThLbThoT0hRQmpKVHZrWk4zNzktOUQ3bWNn?oc=5",
-      "published": "Thu, 10 Dec 2026 07:33:59 GMT"
-    },
-    {
-      "title": "India\u2019s $814 Billion Comeback Faces a Test Beyond AI in 2027 - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQcUIzcUZxWXNvOFN0YWJlamljUjhOTXQ3SlV5SUZXZUp0WWFMVllLQmFOaXZaRWRsTDA3MVQxZ0E2dmJEeWlVaFZIRzd5VTNXa3VsYlZUTDdTbXpkOVl5SlY5U2FiX3dJMWQwWEhXNVR6d3ZCcm5EcTNwSWJoSzc5RF83VkF0MkI2TDdGbUhRWmRqNTQ1TXhra2dUbEFQT2pKRmRJT3NZNGkzQ3V2ZHJJ?oc=5",
-      "published": "Sun, 13 Dec 2026 02:00:00 GMT"
-    },
-    {
       "title": "India\u2019s $814 billion stock market rebound faces major tests in 2027 - Investing.com",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQekRZd0xBZWxXbTRTaXVuRWRRMGdvWVhNZTVXUExLVDF6azJ3UTgyMklmWEdoUklTMTNxajExRndWZ0VNYUo1ZWwtZDAxS3p6Mk9kSU9fcGpNaWg1UWtvby1OZkJJMHZiN2FnX01OTVAzdGVHQlo1cFhNR1lfTUtncDdHeTZaVHhBRnAtTkN3S3FlczNWZk11YVZ0RUhmQVhKMjVXV21NbjNRakRxQzMxblFjZF90YTRGWW05LVdrNA?oc=5",
       "published": "Sun, 13 Dec 2026 04:35:58 GMT"
+    },
+    {
+      "title": "Stock market outlook: Inflation data, crude oil and FII flows to guide markets this week - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNNHRfSzF0dXpaX1loOFpUbDNiTkZTNFJ1R0VTOWNhOVAtQS16QzdXWXdvTEx1RGxRT0dDR3k4N0M5dHVPVlppMWN4SkNPeW9WRlF0UlpJU0M0NGhLc1VFSWpLbEVqcDdJVlhHb1dhZDRfR2NBc2lCRUVlczE5ZkxyYWtBaUFzbU1IeDF2cDBlWFkyZHFfQm5fb2hPQWw1T3pQcThVU1ZvSFFlVlNKdm1FVEVKY0VtWERmeXhlWnU2ZVR3cV9tVC1wQ2hYdTE3Yk1NX1pQNmU1Qkx0SXVsbldhcDUwNUpNdFdWM1YyMURXRjRtMEp5eC0weDVjTTFtMFhRLXfSAYcCQVVfeXFMUFA1VnEteUMyTGtKZHBnQnZWcVZkenFwZW5MdFVlbXE3QS1kOFlySktzTlNYQ21IWE1KQWVsVVdkVlBaX2hhSzNkMGxWOXZsamtGY3lpUE9XMVR3WFVSODNURkhNVTdXYld3aFJ2VHpNMldlY0JXQ1JIY1dKWkpkcEUxLWhDeFhQUHNVUE9RSVlDWDNhdUExc3BDTHJKdzQ3WEkwNVR6eFZTQTl5bFNXZlMzQlgyR0pWekV5RDFPcVVZd09jaW0wU0NITTF6V25qa19qa3Q1QXdhN2FqWTg0S1FaM3pGekk2UnNTMGdSTFlPQXVFQXVwY2VuWGdlRkh2WkU5WFJVSTA?oc=5",
+      "published": "Sun, 13 Dec 2026 12:36:00 GMT"
+    },
+    {
+      "title": "3 Indian Stocks Riding The Canada India Trade Deal Theme - Yahoo Finance",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNYVZSV0xPdndfQjNuaHFraXVOa0hOTjVWTFRlTE1tRk5kZEM5WDVjSjZoaVM0cXc0MzNIQUZGelZnMjBjcEhIbElvUEI3RXdNYVJPSlZ1NnVieWU4ck9oTE4yYk9fT1EyS01SWGV5cFltakxuX1dCTHpUcmxPYWFpRm1iQXprT080d2FkbHF2OFVBQkJ6UDRIV1Jn?oc=5",
+      "published": "Sun, 13 Dec 2026 10:06:17 GMT"
+    },
+    {
+      "title": "Sensex jumps 800 points: 3 reasons why stock market is rising today - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOaDBkUUczUmNpb3IwMUI1N1Q3U09QYklOcEE2UEtKbFlWck54NGhpSTI5SWRkeUFlWGpMcEk1RWpXVS1XVHBDVmVmUFEtVUpXbTR4M1I0QWFBTmUyZmhWQnRRMTFOOXNnOHR0Z0xaWXNPWDJ5aUpfc05yVE1uSmcwX3RBTjdSUm9vNjBXVUlUN2MyUUR0cTV6SUZNaFRBclpNR0k4Rkw0dWV4eVhqWWdsVWtVVkVKLW5CRmNrUU04TXBUWkxCckZxcXFzcFFLb3JuaEx1cXV2NkJIMXc1XzJpUVZXc0ZuajDSAewBQVVfeXFMTTFXRHR0T3Vwem1UNlM5NzM3ZUVtQ1ZfT05uakNzQUVKZ1VyQWRHNlo4Z1NVUFY3V1RrTDlEaUhSVFd5TnI3RnVDZTFXUGpNczJuRXpFTHU0bm1MMkZoYXFYRURhMUY0aWQxUU1fR0ZwZlZ0SlVpYWtLSGFQMm51OFowNVZod1U3VGl3cFNiWEtkZXlUcC1zQ0IwWmZmcjlZcGlJNlVNTWt4OGxQYndSTWRHUkxfdmhwRWpzbEppQTBEVkd5N1lZVkFmS3BBTlRCdm5ZYjNmX3hFaVo0YU54X202TldFS1ZyY3VoUGw?oc=5",
+      "published": "Fri, 11 Dec 2026 08:59:17 GMT"
     }
   ],
-  "last_updated": "2026-12-13 07:44 UTC"
+  "last_updated": "2026-12-13 23:11 UTC"
 }
