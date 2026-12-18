@@ -1,74 +1,62 @@
 {
   "Nifty 50": {
-    "price": 25728.55,
-    "change": 68.3,
-    "pct": 0.27
+    "error": "single positional indexer is out-of-bounds"
   },
   "Bank Nifty": {
-    "price": 63909.6,
-    "change": 329.85,
-    "pct": 0.52
+    "error": "single positional indexer is out-of-bounds"
   },
   "Sensex": {
-    "price": 83912.12,
-    "change": 325.57,
-    "pct": 0.39
+    "error": "single positional indexer is out-of-bounds"
   },
   "India VIX": {
-    "price": 13.39,
-    "change": -0.77,
-    "pct": -5.42
+    "error": "single positional indexer is out-of-bounds"
   },
   "Nifty IT": {
-    "price": 32692.7,
-    "change": 434.4,
-    "pct": 1.35
+    "error": "single positional indexer is out-of-bounds"
   },
   "Nifty Midcap": {
     "error": "single positional indexer is out-of-bounds"
   },
   "Dow Jones": {
-    "price": 49448.32,
-    "change": 474.53,
-    "pct": 0.97
+    "price": 49691.25,
+    "change": 717.46,
+    "pct": 1.46
   },
   "Nasdaq": {
-    "price": 24558.63,
-    "change": 138.46,
-    "pct": 0.57
+    "price": 24839.47,
+    "change": 419.29,
+    "pct": 1.72
   },
   "S&P 500": {
-    "price": 7243.06,
-    "change": 46.46,
-    "pct": 0.65
+    "price": 7304.71,
+    "change": 108.11,
+    "pct": 1.5
   },
   "Nikkei 225": {
     "error": "single positional indexer is out-of-bounds"
   },
   "Hang Seng": {
-    "price": 22006.64,
-    "change": 133.97,
-    "pct": 0.61
+    "error": "single positional indexer is out-of-bounds"
   },
   "Crude Oil (Brent)": {
-    "price": 88.56,
-    "change": -1.1,
-    "pct": -1.23
+    "price": 87.93,
+    "change": -1.73,
+    "pct": -1.93
   },
   "Crude Oil (WTI)": {
-    "price": 81.52,
-    "change": 0.01,
-    "pct": 0.01
+    "price": 80.76,
+    "change": -0.75,
+    "pct": -0.92
   },
   "Gold": {
-    "price": 3652.9,
-    "change": -81.7,
-    "pct": -2.19
+    "price": 3670.5,
+    "change": -64.1,
+    "pct": -1.72
   },
   "Silver": {
-    "price": 42.67,
-    "change": -0.66,
-    "pct": -1.52
+    "price": 43.04,
+    "change": -0.28,
+    "pct": -0.64
   },
   "USD/INR": {
     "price": 92.29,
@@ -76,14 +64,14 @@
     "pct": 0.22
   },
   "Dollar Index": {
-    "price": 106.34,
-    "change": 0.29,
-    "pct": 0.27
+    "price": 106.31,
+    "change": 0.26,
+    "pct": 0.24
   },
   "US 10Y Yield": {
     "price": 4.98,
     "change": 0.01,
-    "pct": 0.24
+    "pct": 0.16
   },
   "news": [
     {
@@ -97,14 +85,14 @@
       "published": "Fri, 18 Dec 2026 14:33:09 GMT"
     },
     {
+      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback - CNBC",
+      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hakNxOUc4alJpRldyOHFHVDZlMktCNlM1SnNLME14YTVSRFhtbktRYnljUzNGVTQwNmIwdkw1Y0twaW1PTTdmTmRrTVFKZUJKakh6S2Y2RW9Ob0xJV1lmbTlaa3R1WlVIQ1VGZk43UV95cDRSMUJfSHJ30gF_QVVfeXFMTW8zY05sOVRhdV9UTlZXcHgwZm51NnBaOURzZGtNS1FwSmd4aGF2OHBBcFZXalBFVXdGVnc3cEFIellkQXBmODFCYUEwVFlYQlFOODFiM0ZBN1FiTWhudXFGc2h0S00wQXhDeVVoRTZIZEdvT2d5TXdWSUVjb2VuOA?oc=5",
+      "published": "Fri, 11 Dec 2026 07:02:01 GMT"
+    },
+    {
       "title": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment - Reuters",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5",
       "published": "Fri, 18 Dec 2026 10:29:26 GMT"
-    },
-    {
-      "title": "Bernstein warns of 3 risks that could test India\u2019s stock market in 2027 - The Financial Express",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTdCVDBQdEJVWnNFUFBua2NCSGNqRFlyeUtrMzBUS0RyTnN1ei1fWHowTXBTZ0lINlFXbC0xbFBaMkU0NWhfdldPRXZtdUhmbnZOeWFoc1NURFI4ZTB0UGRmWldtSjhoeVZvNEh0Ri05Z3ItSFE4VFc2bkh4NUVFNFlURGh5bXBxaHljdE5ueWR4RWRLVV9VbEhocFBjVi1LNTJfTmRMY2VQOFl4ei0wRWFZSUxnWVBOOFQw0gHCAUFVX3lxTFBUSGZKYzNMMkZtSmdPUFVWOVlMMThKOVRxcE5qbU9CYUl6ck1jbS0wcVJxN19lRDAxdE9BdHZXdndtQlVuSEozeHBaOFRfcktHdmJuYkZWRWdWUDJVQlVJRWRqVXpBS3J1dWhRWE1sRW44SkJRVG5mWTVDWGRqa3NwMm8yWTFqZGdiVUtvQ29sZnZDc1ZPXzdmczVIQlFqLUtDaE1fSGxtR0JYN2VpVTBReGhhc1RVVEFTcU1GMlF6US13?oc=5",
-      "published": "Fri, 18 Dec 2026 10:10:07 GMT"
     },
     {
       "title": "Sensex Today Ends 68 Points Higher | Nifty Above 25,700 | BSE Up 9% - Equitymaster",
@@ -112,20 +100,20 @@
       "published": "Fri, 18 Dec 2026 10:37:05 GMT"
     },
     {
-      "title": "GIFT NIFTY futures signal positive open for Indian stocks on Dec 18 despite sharp rebound in crude oil prices - Upstox",
-      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNU2I3bG5iU0stV3l0TVpUZ1RKNWlENW9kT1RjTk1RWFhRMUV3dDB6YnJfM2hpT2hHcHZLR3JDX0daSEEzbzdMRkVwdlJncTdCRXFDT0w4ZktjTDdVYlVjQnVsSV9VaDFGbzRLcGJuRXhOX2gxMDJadjdYRlZWUFNiTGhHTXB6N3YzOWFLb0JrNnA0aTFjZ3gtdnBXa3RodE9KSVJ2Y1RyMVZEY0NxaU5JVm1JbGlYUzNad2l1WDh4MVlKQk15dEpRNUxscDVFY1hSMmhfZ3liTWFOMFMzOXVOTU5nUThUX1VuQk1oeWNQRXFlcUZ3ckxXRm95MnI?oc=5",
-      "published": "Fri, 18 Dec 2026 02:01:39 GMT"
+      "title": "Stock Market Weekly Round-Up (Dec 14\u201318, 2026) - The Indian Awaaz",
+      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBoZzBjNXRRYmY4enh5ak1CNnRCUDdCREg5Q0hKSXJJNDZvY2xVWGttWGdxZWUtbHFOLW5odlRKdW5Id2JIaUtkelJSSjdMTTZRdmVGTlhGX3hnSkJOdWRlUmVMYTNJeE12LU1UakxQM0NDYmxhZC1MYWJtMA?oc=5",
+      "published": "Fri, 18 Dec 2026 17:04:40 GMT"
     },
     {
-      "title": "Indian Stock Markets Edge Higher on PSU Banks, Healthcare, FIIs - Rediff Money",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPZkotamF0NjQzZ25tSm1hY3ByaFFQSHBFeGxId2ZteGVRbUhmeEhucFF5OXgwRzFDQ0s2cHByM0ROVGRLNkZSUWpHT29RUlE1ZU1EZEl4MFp4SDh1VXRoT2xTckQ3OW5hOExmbWI1Rk92S0lJVW4zeGlwc1FsZ0VQY204OFRjU2M5aEVwX1AwdTBxOEtMc3ZsTk91a3lvRVdVUEhsYWdmWWxsenJ0RzRhVk56NNIBuAFBVV95cUxPNGZFc1NQT1dvVTJ1WHRXOVFMSWk1cEplQmpEUDJXSU1KcU56U29VUXpWN1JwTm9lekZ2RjBueWdaQXUtNTY4d3lNc3M1cldNNjVBOUJjc2RLbE5mTURSUkc3R1UwNnczSWF3Z29WZjVrdnpBLVhpZjFNYTZFUTFJU1VFUU85Q0NWVmlPb1Q0TG41azZKMFZic01DTlFTS2llcm5ZUTVLeC1UTFNiLVItMHg2eUJ6aHlv?oc=5",
-      "published": "Fri, 18 Dec 2026 11:21:14 GMT"
+      "title": "Indian Stock Markets Recover $814 Billion: Why Foreign Investors Are Back After 2 Years - NDTV",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPRXU1RktTcjRPYjVkN1pBMEtRSG5UY3BTcFF6N0otYWoxYkg0ZWQyQWhxV2lINGpaX0U5OTBXa2dkMzFpeV9rMG1zaXZYdlZhdXowaTVNNUZtbUc3YS1XNVhodVRUeDJFTkJhd01BS0hReUdvMy1hNV9aSUdnUkc2UWxXZWVMS2VCYkVBbG9pa1JGWEJTOEhqUlFtWWtTQ2xsSnU5ZjRDTXEySzVjdWRoMnFzRWJhUG0wWXo1SkVhVUdfbmNuVmhzUVV30gHSAUFVX3lxTFBkT19NOGZNVmx2OURPWW10anN0TnlTUUNzN01OZV93R0cydVllbFBNNFExd2dzbDF6MXNHZUdTNGRvRnpxc0paRFNpWm04QklrWUR3aHZvQmR4ZGFQSm03U21BVEUxZzNjckRfMnFUZjRSOEFuVVMtVjFkRi1kcFZ3UHBmZHp6aF9HOFl4TFNCa0Vndi1OVzRJYnExR1FpcTdCSmRCeWVOTk9hWDNsNHlZREV4ZHFleC1Ib2w3MmJ6U1ltTkU5MWVzNzl6ZlNHWG9jUQ?oc=5",
+      "published": "Fri, 18 Dec 2026 03:44:11 GMT"
     },
     {
-      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hakNxOUc4alJpRldyOHFHVDZlMktCNlM1SnNLME14YTVSRFhtbktRYnljUzNGVTQwNmIwdkw1Y0twaW1PTTdmTmRrTVFKZUJKakh6S2Y2RW9Ob0xJV1lmbTlaa3R1WlVIQ1VGZk43UV95cDRSMUJfSHJ30gF_QVVfeXFMTW8zY05sOVRhdV9UTlZXcHgwZm51NnBaOURzZGtNS1FwSmd4aGF2OHBBcFZXalBFVXdGVnc3cEFIellkQXBmODFCYUEwVFlYQlFOODFiM0ZBN1FiTWhudXFGc2h0S00wQXhDeVVoRTZIZEdvT2d5TXdWSUVjb2VuOA?oc=5",
-      "published": "Fri, 11 Dec 2026 07:02:01 GMT"
+      "title": "Bernstein warns of 3 risks that could test India\u2019s stock market in 2027 - The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTdCVDBQdEJVWnNFUFBua2NCSGNqRFlyeUtrMzBUS0RyTnN1ei1fWHowTXBTZ0lINlFXbC0xbFBaMkU0NWhfdldPRXZtdUhmbnZOeWFoc1NURFI4ZTB0UGRmWldtSjhoeVZvNEh0Ri05Z3ItSFE4VFc2bkh4NUVFNFlURGh5bXBxaHljdE5ueWR4RWRLVV9VbEhocFBjVi1LNTJfTmRMY2VQOFl4ei0wRWFZSUxnWVBOOFQw0gHCAUFVX3lxTFBUSGZKYzNMMkZtSmdPUFVWOVlMMThKOVRxcE5qbU9CYUl6ck1jbS0wcVJxN19lRDAxdE9BdHZXdndtQlVuSEozeHBaOFRfcktHdmJuYkZWRWdWUDJVQlVJRWRqVXpBS3J1dWhRWE1sRW44SkJRVG5mWTVDWGRqa3NwMm8yWTFqZGdiVUtvQ29sZnZDc1ZPXzdmczVIQlFqLUtDaE1fSGxtR0JYN2VpVTBReGhhc1RVVEFTcU1GMlF6US13?oc=5",
+      "published": "Fri, 18 Dec 2026 10:10:07 GMT"
     }
   ],
-  "last_updated": "2026-12-18 15:31 UTC"
+  "last_updated": "2026-12-18 20:02 UTC"
 }
