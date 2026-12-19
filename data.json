@@ -53,34 +53,34 @@
     "pct": 0.61
   },
   "Crude Oil (Brent)": {
-    "price": 88.23,
-    "change": -1.43,
-    "pct": -1.59
+    "price": 90.02,
+    "change": 0.36,
+    "pct": 0.4
   },
   "Crude Oil (WTI)": {
-    "price": 81.05,
-    "change": -0.46,
-    "pct": -0.56
+    "price": 81.25,
+    "change": -0.26,
+    "pct": -0.32
   },
   "Gold": {
-    "price": 3675.1,
-    "change": -59.5,
-    "pct": -1.59
+    "price": 3677.9,
+    "change": -56.7,
+    "pct": -1.52
   },
   "Silver": {
-    "price": 43.1,
-    "change": -0.22,
-    "pct": -0.5
+    "price": 42.75,
+    "change": -0.58,
+    "pct": -1.33
   },
   "USD/INR": {
-    "price": 92.29,
-    "change": -0.0,
-    "pct": -0.0
+    "price": 92.31,
+    "change": 0.01,
+    "pct": 0.02
   },
   "Dollar Index": {
-    "price": 106.44,
-    "change": 0.39,
-    "pct": 0.37
+    "price": 106.29,
+    "change": 0.24,
+    "pct": 0.23
   },
   "US 10Y Yield": {
     "price": 4.98,
@@ -89,14 +89,14 @@
   },
   "news": [
     {
-      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today\u2019s Trade - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-      "published": "Fri, 18 Dec 2026 03:45:10 GMT"
+      "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
+      "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
+      "published": "Wed, 16 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices rise; can 2026 returns turn positive? - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPd19Nb1NzQzRCSGp3c2RMS3VjSTMzNzhQZU5QSHFuXzhBNDVIV0pZUml3M1ljX3FFaThrMGFJeDNQWUJQRmYzWDljdU5rR25NcTJULVVaZHMwSDZ3SDdtQTNlcnFfemN4STJOVjhiUlNFQ2RXMl9VVzYzWEhWX3pTeWFBNUhlMVFNc2puRURBbW5kcG1DckUzdlVKd003ejR3ZGo2d0QyOHpWRnM3MzNzeWV4cXYxNDRPeEdmc2RYRkswbzU5TDRlc0lCY09sV3gyUm8taWhHcHZ3MXpGZHRnU3FKMEpGdFhQVHBDeC1KX3o4ckVHZzMwQ2VhcFdkWEZYNldrdVpueGtNd1JWRkHSAZMCQVVfeXFMTmwtclJINFRUNkNpWG9TaVVlX0FXTzhTaHAySHJHcU1CYVZuUlJWXzd2ZjcwSy11dTV5QngtSWZfbHZwMVFtSjE4aXc5VmY3VnloR2hwWkRWYVJ1YkdrS1kySVAweUhOUEhnN2xnaGVSNkVtN0JuNkxKcDc3R0ktNF8wWWQ1QTVCUnpZSU8zWTRRNV9xeV9KSDF0TDcyd2dmRnIzWWdYbHIzVjdYSnN6aVRzUkJROVpWcnNCUDE5MlE1UkdLTHV2dWNkNmVzTEVFSFJwV2tnYkdSM1RIOTdFbXU4QUVRYXhndWlJWXFPR3JlVW1OT1V2S3hpZUVHcnNUeVZyQXU4cEVxNE1oWlZCSW5ab1E?oc=5",
-      "published": "Fri, 18 Dec 2026 14:33:09 GMT"
+      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today\u2019s Trade - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback - CNBC",
@@ -104,19 +104,9 @@
       "published": "Fri, 11 Dec 2026 07:02:01 GMT"
     },
     {
-      "title": "Sensex Today Ends 68 Points Higher | Nifty Above 25,700 | BSE Up 9% - Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOM3ozelVvRzl3VFFtSW5TU19EUjhHYnRuU3BpX21FWG5vWnJQSHlMeFlBa1NzUTNTLXYzd0pNYkVadDJQV2lrVWZaZDRaMmpJajhBVlRlMkowRWc3WmdWLUlsUjVFWFZPLVYwem1ybTdxRU5aLVRKblNjWm55dkJjbWk0LXBMMFRuWkwxOGhMNTZZOTRJX1lHLTlRRTVrTUNnbEFSRlpPdTcxWmZrSUJXWjU2TWFtZUw0SUFXdWY0SXJlUQ?oc=5",
-      "published": "Fri, 18 Dec 2026 10:37:05 GMT"
-    },
-    {
-      "title": "Indian shares log weekly losses as higher crude, AI stock bounce-back temper sentiment - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSGdjTGl6NDg3aG9qaGRzY0VRTkJnQkVpV3N6YkRocWFUT0MxM3I1LTBValBSSnJ2d1ppU05WdE9QcE4tckVTRi1vano3MWZTazN5NXZDS2RRS1Z6U20wRklLWTM5OGplNDNENmNkV3hyd0NyV1NSanZuYk02c2xQY3hOLVNIME95RWUtaDRpX0w4Rm45TUNTa25TZnZ6UXI5bGl1aVBzZklhX3Y5?oc=5",
-      "published": "Fri, 18 Dec 2026 10:29:26 GMT"
-    },
-    {
-      "title": "Foreign investors ditch old favourites for a very different 'new India' bet - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOOHR6LV9veWNfTXN5RHNkZC1kVTNFZnI2bWN4NG1lNkVVNXJsVmxaejE0eTVGeEF4ZjBtSjBBVUZBbzBfMkpQbjRHdHpyaWlLdTRvUHI5dl9kS191MWhwcmdhRmJVWE4tOFFvSXpJZi1iT1BGRllDWWRWTC1JNmg5NkRGSTRxdlNpTE5ac3pyMDBFeThZQjVRbzQycmtaZDNVbFhJMWVIWVJZODFicFB2alZkMklkemNWV1YzcXlEUS10SlUtZXF4czQ1OWxHUjF1dFJzTHNQVlRVaU4yUHhfQ0Z5aVF3bExBUFhwV2ZsazdaaXlEd1d4VmJaNzNqeTFDS1hCSDU1T3h2SVkzR25mUk9hNkLSAZoCQVVfeXFMUGZZT21jZVhfWjBKUDlLS3JJbVJEM1ZCaEZVd2RDcXZkSnduZTBBaWQzdGd3WldQSVk2MDBqWTFuWHlYa2VMSkhRVXNQWTVqS0dDWkNkVDVIZ3lJRXJobEQzOFkwdWk4Qk5kQy16YjJWdTA4YU5HQWhhd2R2TUpNMmhJNERQei1wekZQWUZtRkluVUlSOFFldDJZcWVjUXQ5ci0yOFRHR3BjZERWdUdqcWxjMVA3dHdjazBENWhsRlBQNlFLWk01TEM4TVJWTVdBazRwSHczeXBHcUFXaWRYQ190ajhSdDVqWXd2Y3lGSmRHZTdodnZ1LVJBVE0zYzAzX2ZiSkRidnRFbVRScTF5RGZzSXdGVkQ2LTJ3?oc=5",
-      "published": "Sat, 19 Dec 2026 01:14:10 GMT"
+      "title": "Indian stock market: Sensex, Nifty snap 2-week winning streak as crude prices rise; can 2026 returns turn positive? - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPd19Nb1NzQzRCSGp3c2RMS3VjSTMzNzhQZU5QSHFuXzhBNDVIV0pZUml3M1ljX3FFaThrMGFJeDNQWUJQRmYzWDljdU5rR25NcTJULVVaZHMwSDZ3SDdtQTNlcnFfemN4STJOVjhiUlNFQ2RXMl9VVzYzWEhWX3pTeWFBNUhlMVFNc2puRURBbW5kcG1DckUzdlVKd003ejR3ZGo2d0QyOHpWRnM3MzNzeWV4cXYxNDRPeEdmc2RYRkswbzU5TDRlc0lCY09sV3gyUm8taWhHcHZ3MXpGZHRnU3FKMEpGdFhQVHBDeC1KX3o4ckVHZzMwQ2VhcFdkWEZYNldrdVpueGtNd1JWRkHSAZMCQVVfeXFMTmwtclJINFRUNkNpWG9TaVVlX0FXTzhTaHAySHJHcU1CYVZuUlJWXzd2ZjcwSy11dTV5QngtSWZfbHZwMVFtSjE4aXc5VmY3VnloR2hwWkRWYVJ1YkdrS1kySVAweUhOUEhnN2xnaGVSNkVtN0JuNkxKcDc3R0ktNF8wWWQ1QTVCUnpZSU8zWTRRNV9xeV9KSDF0TDcyd2dmRnIzWWdYbHIzVjdYSnN6aVRzUkJROVpWcnNCUDE5MlE1UkdLTHV2dWNkNmVzTEVFSFJwV2tnYkdSM1RIOTdFbXU4QUVRYXhndWlJWXFPR3JlVW1OT1V2S3hpZUVHcnNUeVZyQXU4cEVxNE1oWlZCSW5ab1E?oc=5",
+      "published": "Fri, 18 Dec 2026 14:33:09 GMT"
     },
     {
       "title": "Indian stock markets cheer interim US trade deal, Sensex jumps 300 points in early trade - DD News",
@@ -124,10 +114,20 @@
       "published": "Tue, 15 Dec 2026 04:21:00 GMT"
     },
     {
-      "title": "Stock Market Update 18 December 2026: Sensex Fell Over 150 Pts; Nifty 50 Below 25,650 in Early Trading - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPanpjdTJwc2FlTzZiMUlXWFZBczJMTmFmSHh5Z0dDNDdGLXV2WGI5N3dqNnVuajFFeE4tTDBfU0oxRFRqbmNjU2N0Ry16V0FhMkt6UXotcy1jb2VsaGozS2VKNi1VSHY2Vm40bldKTU1rV1hQTEdERDhib3MzWFc3Z25vT21jbFpwN2lFNXFaWGNSUUdsd01MWlkxU0EtdG9YLUkwN2pZejBXYXFxcnRWMXlBVHNuNVBtdWlnQU1iSnNMdnp2SjhvY08tbE05Vi00ckZIaUZUb0JKZw?oc=5",
-      "published": "Fri, 18 Dec 2026 04:39:07 GMT"
+      "title": "Foreign investors ditch old favourites for a very different 'new India' bet - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOOHR6LV9veWNfTXN5RHNkZC1kVTNFZnI2bWN4NG1lNkVVNXJsVmxaejE0eTVGeEF4ZjBtSjBBVUZBbzBfMkpQbjRHdHpyaWlLdTRvUHI5dl9kS191MWhwcmdhRmJVWE4tOFFvSXpJZi1iT1BGRllDWWRWTC1JNmg5NkRGSTRxdlNpTE5ac3pyMDBFeThZQjVRbzQycmtaZDNVbFhJMWVIWVJZODFicFB2alZkMklkemNWV1YzcXlEUS10SlUtZXF4czQ1OWxHUjF1dFJzTHNQVlRVaU4yUHhfQ0Z5aVF3bExBUFhwV2ZsazdaaXlEd1d4VmJaNzNqeTFDS1hCSDU1T3h2SVkzR25mUk9hNkLSAZoCQVVfeXFMUGZZT21jZVhfWjBKUDlLS3JJbVJEM1ZCaEZVd2RDcXZkSnduZTBBaWQzdGd3WldQSVk2MDBqWTFuWHlYa2VMSkhRVXNQWTVqS0dDWkNkVDVIZ3lJRXJobEQzOFkwdWk4Qk5kQy16YjJWdTA4YU5HQWhhd2R2TUpNMmhJNERQei1wekZQWUZtRkluVUlSOFFldDJZcWVjUXQ5ci0yOFRHR3BjZERWdUdqcWxjMVA3dHdjazBENWhsRlBQNlFLWk01TEM4TVJWTVdBazRwSHczeXBHcUFXaWRYQ190ajhSdDVqWXd2Y3lGSmRHZTdodnZ1LVJBVE0zYzAzX2ZiSkRidnRFbVRScTF5RGZzSXdGVkQ2LTJ3?oc=5",
+      "published": "Sat, 19 Dec 2026 01:14:10 GMT"
+    },
+    {
+      "title": "Stock Market 2026: 6 Events That Shaped Sensex, Nifty - HDFC Sky",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQR2w4SWh3clpBMTJxNlN3V05QWnJLTDQ3VnlnUV9tWm5oYi1JbzNOaUZZTFUxZkxmLW9leVdpQzZvRDJsN1psaGlXT21FR0ZvMnlOcHNkbXI0RzUzR2NPUnlkdUZGMTV2YlVCNjRxczIyZms2aHlxNUVDQktKQzNtUS1TUE00aGduN2FMRlE1SnVnSS00UXM3ZHpB?oc=5",
+      "published": "Sat, 19 Dec 2026 04:52:37 GMT"
+    },
+    {
+      "title": "Best 3 stocks to buy: Nestle India, Tech Mahindra, LT by Sumeet Bagadia | Target price, stop-loss, market outlook - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxPWUlGelBwOHkyYWZiMlE3QzNJangtc2ZuMThCSHNPR211WFVveWhBRmllOWdhNkZKT194ZEhQUzloUkFBenMyTmwzaW55TVVhdWZ4QWpsSENqcWNrMnlCM0dDUC1zNVFicWhWZGx5T1NCc3BIeE4xYkhHWnpmNGN2VVdzVk4yX1lQaVB4TEdJcWpWdlVCZGt4Q1M4ajFLRUhrZGpfVXZmUTlGRTJGN1gzekFTRVQ1M1dyY3ZNUjRFbkZZMDdaSjhIOGhwa3V2WTlneFRSdmJ1Y1JweXlaRk5FTFMtTmlkZVdLbldyWk1lQnRpZEFxbFYyRTVjT2FBUWhjZVNjWUFfUdIBjAJBVV95cUxNSGlZZmJRb1NqZEg4OTVYa2ZWU1BETVZYQnhsTGVsQy1ma0hnNnFFRHQzeHlCLU5IU01vRG91Y3I4NTQtMkRqYTJ6UnpHek9EYlJ6Y05ZX01pVnhrS1dodkZSN3ZEYkoteDJQYnNfOEdRYzVIQlRKUko2Z2kyMnE4UkNWR295QnVQc1V1UjNzYl9tY3BES1ZjMm1zZUhZV2F5ZUpSRnVDU1Myel9JaUZNSmRtb1ItS081VDVFVFVMb3NjRGhUaXp0aE5TbU5iRXBmWVBHSE9lT3pIVzRwc3Q4bzRJZk1ob3RkVG11ZHlSMFJTUjhoaElzNllDQV9tZkk2RDlaVE1aaXVUZlp0?oc=5",
+      "published": "Sat, 19 Dec 2026 03:49:09 GMT"
     }
   ],
-  "last_updated": "2026-12-19 02:39 UTC"
+  "last_updated": "2026-12-19 08:35 UTC"
 }
