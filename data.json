@@ -1,18 +1,28 @@
 {
   "Nifty 50": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 25728.55,
+    "change": 68.3,
+    "pct": 0.27
   },
   "Bank Nifty": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 63909.6,
+    "change": 329.85,
+    "pct": 0.52
   },
   "Sensex": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 83654.4,
+    "change": 67.85,
+    "pct": 0.08
   },
   "India VIX": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 13.39,
+    "change": -0.77,
+    "pct": -5.44
   },
   "Nifty IT": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 32692.7,
+    "change": 434.4,
+    "pct": 1.35
   },
   "Nifty Midcap": {
     "error": "single positional indexer is out-of-bounds"
@@ -33,10 +43,14 @@
     "pct": 1.46
   },
   "Nikkei 225": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 60482.35,
+    "change": 716.39,
+    "pct": 1.2
   },
   "Hang Seng": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 22006.64,
+    "change": 133.97,
+    "pct": 0.61
   },
   "Crude Oil (Brent)": {
     "price": 88.23,
@@ -60,8 +74,8 @@
   },
   "USD/INR": {
     "price": 92.29,
-    "change": 0.2,
-    "pct": 0.22
+    "change": -0.0,
+    "pct": -0.0
   },
   "Dollar Index": {
     "price": 106.44,
@@ -100,14 +114,14 @@
       "published": "Fri, 18 Dec 2026 10:29:26 GMT"
     },
     {
+      "title": "Foreign investors ditch old favourites for a very different 'new India' bet - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMilAJBVV95cUxOOHR6LV9veWNfTXN5RHNkZC1kVTNFZnI2bWN4NG1lNkVVNXJsVmxaejE0eTVGeEF4ZjBtSjBBVUZBbzBfMkpQbjRHdHpyaWlLdTRvUHI5dl9kS191MWhwcmdhRmJVWE4tOFFvSXpJZi1iT1BGRllDWWRWTC1JNmg5NkRGSTRxdlNpTE5ac3pyMDBFeThZQjVRbzQycmtaZDNVbFhJMWVIWVJZODFicFB2alZkMklkemNWV1YzcXlEUS10SlUtZXF4czQ1OWxHUjF1dFJzTHNQVlRVaU4yUHhfQ0Z5aVF3bExBUFhwV2ZsazdaaXlEd1d4VmJaNzNqeTFDS1hCSDU1T3h2SVkzR25mUk9hNkLSAZoCQVVfeXFMUGZZT21jZVhfWjBKUDlLS3JJbVJEM1ZCaEZVd2RDcXZkSnduZTBBaWQzdGd3WldQSVk2MDBqWTFuWHlYa2VMSkhRVXNQWTVqS0dDWkNkVDVIZ3lJRXJobEQzOFkwdWk4Qk5kQy16YjJWdTA4YU5HQWhhd2R2TUpNMmhJNERQei1wekZQWUZtRkluVUlSOFFldDJZcWVjUXQ5ci0yOFRHR3BjZERWdUdqcWxjMVA3dHdjazBENWhsRlBQNlFLWk01TEM4TVJWTVdBazRwSHczeXBHcUFXaWRYQ190ajhSdDVqWXd2Y3lGSmRHZTdodnZ1LVJBVE0zYzAzX2ZiSkRidnRFbVRScTF5RGZzSXdGVkQ2LTJ3?oc=5",
+      "published": "Sat, 19 Dec 2026 01:14:10 GMT"
+    },
+    {
       "title": "Indian stock markets cheer interim US trade deal, Sensex jumps 300 points in early trade - DD News",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHJiSGxvWGZKU2FhYm5OWDV1NEpNMXBHZk9EelV0bFlWcGlRUjhGS3ZzbGpZYTVfMDItZGF1UDl3UGZQWDhlZmFlVlAtNmtFTlZBa0YwVVZyazNYN1dPSFlLeEc3QXZSVzFsNEcxd1ZPdFNDZ0RIejZWS1ZteDFnYlBGNGhaRm9qbEJuNlRfMDh6VzU0S1RudExCOFh5eUtXRm5mNFAtbEFfbzA2VGd5VUtXZw?oc=5",
       "published": "Tue, 15 Dec 2026 04:21:00 GMT"
-    },
-    {
-      "title": "Bernstein warns of 3 risks that could test India\u2019s stock market in 2027 - The Financial Express",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPNTdCVDBQdEJVWnNFUFBua2NCSGNqRFlyeUtrMzBUS0RyTnN1ei1fWHowTXBTZ0lINlFXbC0xbFBaMkU0NWhfdldPRXZtdUhmbnZOeWFoc1NURFI4ZTB0UGRmWldtSjhoeVZvNEh0Ri05Z3ItSFE4VFc2bkh4NUVFNFlURGh5bXBxaHljdE5ueWR4RWRLVV9VbEhocFBjVi1LNTJfTmRMY2VQOFl4ei0wRWFZSUxnWVBOOFQw0gHCAUFVX3lxTFBUSGZKYzNMMkZtSmdPUFVWOVlMMThKOVRxcE5qbU9CYUl6ck1jbS0wcVJxN19lRDAxdE9BdHZXdndtQlVuSEozeHBaOFRfcktHdmJuYkZWRWdWUDJVQlVJRWRqVXpBS3J1dWhRWE1sRW44SkJRVG5mWTVDWGRqa3NwMm8yWTFqZGdiVUtvQ29sZnZDc1ZPXzdmczVIQlFqLUtDaE1fSGxtR0JYN2VpVTBReGhhc1RVVEFTcU1GMlF6US13?oc=5",
-      "published": "Fri, 18 Dec 2026 10:10:07 GMT"
     },
     {
       "title": "Stock Market Update 18 December 2026: Sensex Fell Over 150 Pts; Nifty 50 Below 25,650 in Early Trading - Kotak Neo",
@@ -115,5 +129,5 @@
       "published": "Fri, 18 Dec 2026 04:39:07 GMT"
     }
   ],
-  "last_updated": "2026-12-18 23:40 UTC"
+  "last_updated": "2026-12-19 02:39 UTC"
 }
