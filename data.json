@@ -65,9 +65,9 @@
     "error": "single positional indexer is out-of-bounds"
   },
   "USD/INR": {
-    "price": 92.31,
-    "change": 0.01,
-    "pct": 0.02
+    "price": 92.29,
+    "change": -0.0,
+    "pct": -0.0
   },
   "Dollar Index": {
     "error": "single positional indexer is out-of-bounds"
@@ -79,14 +79,14 @@
   },
   "news": [
     {
-      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today\u2019s Trade - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-      "published": "Thu, 01 Jan 1970 00:00:00 GMT"
+      "title": "Why China\u2019s stock market can\u2019t keep up with India\u2019s - The Japan Times",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNazBLdFpVbkFTU2huOGtnTHh5X3BUVjNfa2pZOXd6M1lYNFhEYWJhUXFMekRQUTRVd2hnTWh4QmVGZld5NWFmc0E5dU1nRWdsUFBVellLcnF1bGRBdXBZZi00XzNLbUlTMHctZl9yVkVrcUhZd1lMVzdfYmRBN1UzN2o1VXRVOFRMZXV5WjVRMk5UdTlf?oc=5",
+      "published": "Sun, 20 Dec 2026 04:17:00 GMT"
     },
     {
-      "title": "Stock market outlook: Crude oil, FII activity and US data to drive trade this week - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcjBweXB1RkhYM1lrUHVWb2lvNmJyQmFQdnpseEdyOFZ0WUZVczNMYmJ3MVRpelMxcmJkSlVZbDNLdDdSeC0zcUtMdmVFZEdWUlQ2eV81RTBFb0JDeEd1c1IyTFN6XzgyMmZvNmZtSzFsd3Y2T0xZZnFfeW01MUhaYTluaExDMWZ4WW8xVGpLYUpLUlhCZ1VjQUV4Rks3YktBaElFa3F1Z0VnS0gxZTJFVVF4VURnUmFDakJJMUVMWmtJcFl3MV8xQ1FDSFhUUVVVRVo1S0lYQXd4cWxId0JHaWp0YWhRY0N0OWw1ZUJ6SmNNQVdNVnRQVVln0gH_AUFVX3lxTE40Q0RJR0FaZEJ5ejJFVU5CSGxyMm04STFUal85SE9PNnQtenhISVBXbzd6SFFOazg1ZnEwWUJhcVRRRUNHRUZkMXBoRFNzelQ0YVdnQ01qVkx4RlY0R0ZQc3BaZ3JabWg5UEtSTngwWHRGc1laTmxVVU5QMlZiUHpvcVluRnduOUFPUUlKMnJUUnFpdzNiclNPcWxIclQ5Zmx0NGtTYy1qajRJdWVLRlFKNXRUdVluWHpRME9QNVduRExuc2NCVWpRUjVhTG44ZWRfd2Z1X2xGUThVVjJfa2oxbFRYWFNkMHgyQzBxN3hsQWVxT1JIREhKSkxzZkxzOA?oc=5",
-      "published": "Sun, 20 Dec 2026 10:25:00 GMT"
+      "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today\u2019s Trade - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
+      "published": "Thu, 17 Dec 2026 08:00:00 GMT"
     },
     {
       "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback - CNBC",
@@ -94,9 +94,9 @@
       "published": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Why China\u2019s stock market can\u2019t keep up with India\u2019s - The Japan Times",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNazBLdFpVbkFTU2huOGtnTHh5X3BUVjNfa2pZOXd6M1lYNFhEYWJhUXFMekRQUTRVd2hnTWh4QmVGZld5NWFmc0E5dU1nRWdsUFBVellLcnF1bGRBdXBZZi00XzNLbUlTMHctZl9yVkVrcUhZd1lMVzdfYmRBN1UzN2o1VXRVOFRMZXV5WjVRMk5UdTlf?oc=5",
-      "published": "Sun, 20 Dec 2026 04:17:00 GMT"
+      "title": "Stock market outlook: Crude oil, FII activity and US data to drive trade this week - The Times of India",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcjBweXB1RkhYM1lrUHVWb2lvNmJyQmFQdnpseEdyOFZ0WUZVczNMYmJ3MVRpelMxcmJkSlVZbDNLdDdSeC0zcUtMdmVFZEdWUlQ2eV81RTBFb0JDeEd1c1IyTFN6XzgyMmZvNmZtSzFsd3Y2T0xZZnFfeW01MUhaYTluaExDMWZ4WW8xVGpLYUpLUlhCZ1VjQUV4Rks3YktBaElFa3F1Z0VnS0gxZTJFVVF4VURnUmFDakJJMUVMWmtJcFl3MV8xQ1FDSFhUUVVVRVo1S0lYQXd4cWxId0JHaWp0YWhRY0N0OWw1ZUJ6SmNNQVdNVnRQVVln0gH_AUFVX3lxTE40Q0RJR0FaZEJ5ejJFVU5CSGxyMm04STFUal85SE9PNnQtenhISVBXbzd6SFFOazg1ZnEwWUJhcVRRRUNHRUZkMXBoRFNzelQ0YVdnQ01qVkx4RlY0R0ZQc3BaZ3JabWg5UEtSTngwWHRGc1laTmxVVU5QMlZiUHpvcVluRnduOUFPUUlKMnJUUnFpdzNiclNPcWxIclQ5Zmx0NGtTYy1qajRJdWVLRlFKNXRUdVluWHpRME9QNVduRExuc2NCVWpRUjVhTG44ZWRfd2Z1X2xGUThVVjJfa2oxbFRYWFNkMHgyQzBxN3hsQWVxT1JIREhKSkxzZkxzOA?oc=5",
+      "published": "Sun, 20 Dec 2026 10:25:00 GMT"
     },
     {
       "title": "Stock market outlook for upcoming week Dec 21-25: US inflation data to FII flows - 5 factors to dictate Sensex, Nifty - Livemint",
@@ -109,15 +109,15 @@
       "published": "Mon, 05 Oct 2026 07:00:00 GMT"
     },
     {
+      "title": "Indian stock markets cheer interim US trade deal, Sensex jumps 300 points in early trade - DD News",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHJiSGxvWGZKU2FhYm5OWDV1NEpNMXBHZk9EelV0bFlWcGlRUjhGS3ZzbGpZYTVfMDItZGF1UDl3UGZQWDhlZmFlVlAtNmtFTlZBa0YwVVZyazNYN1dPSFlLeEc3QXZSVzFsNEcxd1ZPdFNDZ0RIejZWS1ZteDFnYlBGNGhaRm9qbEJuNlRfMDh6VzU0S1RudExCOFh5eUtXRm5mNFAtbEFfbzA2VGd5VUtXZw?oc=5",
+      "published": "Tue, 15 Dec 2026 04:21:00 GMT"
+    },
+    {
       "title": "Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com",
       "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPb29CSEdxT2gwTHhDUmJ2UDFoelJFajZpSWZtUXMyeFlkR0RjLXVhcW43dHNuZUU5bDZoQ0tpNm5QRkFIRS1vTl90SmFqUnJ5WVAzRng5TzR3ZUkyU2hWTy1oMU95UUlBS2R5ajdLaUNYWExhN25LYjlQSENocmczWVU4TzdpT2tpbTVCTkVKT0RLU0pnUlozeTdXTUtwQXZPUl9HZF83bzRBVlNIWHZRQTBOX0h3d2ZYN2JDVXZvOE9kQVdUZmFJZ0ctQThMb0pHSzRQWlMweUNWWU4w0gHiAUFVX3lxTE5rVVVibnJ5WWFrd184VFN2Mk1WVjNfOEdUbnF0LVlNTTF0Q2l1QW1TR19Tb0ZUV0p4aEVkVWQ1OUE1clcyRm1RNE1WalppMjdobDZZdWhMR0VCczJLLU5nMGxTdVM2V0xrWGxtWFF3UWRRRlhmYzJ4cjVDTnpLdldaM0FVSzBLZVBmaUJyYlRaeEs4aDBjOUtTLXJwUi0tOGlRbThqakdZWTRsMnRlblYyMENVckM3Wk4zZ09qWGZJM3gtVzdUR2FMby1QdU0ybWg0eXlvYmQwaEVVVGh3Ykw3dGc?oc=5",
       "published": "Sun, 20 Dec 2026 07:09:22 GMT"
-    },
-    {
-      "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTnBwZ0NHd29HajN2Z0ZiNEh2cVBpQWRvVUNaMjBzSHdWSjg5RDlWbXhzaTc0amZYYTVObEl3SHlodnJGbWdESUViWlYyWkFWQmFQVDdpaF9pN05ZTFUxMUkyOGVEOWNuRDNERGNHN0Z5X3JKb2x6NHVERFhTRF9uNzhTSWdhR05BYmp3Yzh3Wm5KVllKdF9Kek9yV1dtNFVoQU84THQzMVd4TF9JU09SWU9HNTg2ZEJnSjMzWTI0enpmMTBKb1JKUlEzLW5FZlBPR0s4MjZKNXJlYmVBbWZTVVFvb2RHMlQ1cG8wUHRTaVVVUFJqZXNQakNqVUtwNGxOSWFrWGVnckJkd9IBjwJBVV95cUxNNlFOQlBwQ2hLSVFVT05wRXFWZm9QMlRRU1IxQi1ES3piTUpydWRGYmxJSEctRlRBOVVNM2ZUT3h1SV93UW9WbngwMzM2MzhiS21Waktna1FLQmRDM25OWUhGUXlkMUNNNTBSaHRfQ0xsMjhtamFSUEdXaGFKX1R1cTFfM1VhXzRSZWpoRGIwcFBRZ1RLV0pyTUg0MjV5MGg2RlVKbng1RUphNVZDZGhHQ3F0eEJrcXJxWjFLZ0dGTkhNTHNlN2ZlZ3czczB3d215R1hQRUEwRmRBNDlDOEoyal96RVk3Qm1sM2JqS28yUk9KUzVRMDhCZ1JoS1pEcUtpZWpzN3FldEZhVTAyRkZR?oc=5",
-      "published": "Fri, 18 Dec 2026 01:06:21 GMT"
     }
   ],
-  "last_updated": "2026-12-20 16:01 UTC"
+  "last_updated": "2026-12-20 20:00 UTC"
 }
