@@ -53,24 +53,16 @@
     "pct": 0.61
   },
   "Crude Oil (Brent)": {
-    "price": 90.02,
-    "change": 0.36,
-    "pct": 0.4
+    "error": "single positional indexer is out-of-bounds"
   },
   "Crude Oil (WTI)": {
-    "price": 81.25,
-    "change": -0.26,
-    "pct": -0.32
+    "error": "single positional indexer is out-of-bounds"
   },
   "Gold": {
-    "price": 3677.9,
-    "change": -56.7,
-    "pct": -1.52
+    "error": "single positional indexer is out-of-bounds"
   },
   "Silver": {
-    "price": 42.75,
-    "change": -0.58,
-    "pct": -1.33
+    "error": "single positional indexer is out-of-bounds"
   },
   "USD/INR": {
     "price": 92.31,
@@ -78,9 +70,7 @@
     "pct": 0.02
   },
   "Dollar Index": {
-    "price": 106.29,
-    "change": 0.24,
-    "pct": 0.23
+    "error": "single positional indexer is out-of-bounds"
   },
   "US 10Y Yield": {
     "price": 4.98,
@@ -89,24 +79,19 @@
   },
   "news": [
     {
-      "title": "NSE - National Stock Exchange of India Ltd: Live Share/Stock Market News & Updates, Quotes- Nseindia.com - NSE",
-      "link": "https://news.google.com/rss/articles/CBMiPkFVX3lxTE15aFBDQy1lOHpHNnVLU3dRM1lsWmNDMVRQNWJPcXBDSklxT1VIUnVxVDMwRHJsRTJtdmNLcEd3?oc=5",
-      "published": "Wed, 16 Dec 2026 08:00:00 GMT"
-    },
-    {
       "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today\u2019s Trade - Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
       "published": "Thu, 17 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMGxRWVMzWVlLcTVtREU3bkJTcXQzQWZqTS1pTVc5dDBkR0FUUTBRVkxUa3pENlRkQld1WU1wNVpLVEFBdllmUWdDbGo5R0tZS0x0R3dIeEdBTWpQdi1zLVc1VmFReTc3dE03VW8zYldUem45OW1JMkIyRHFDenZTMVFZRDI1X0hwSmEyOU1OLXJQTno4bGxNT0sxYjNJc01hVWx2MUwwaWpWaUVNQm9MQmVuT2hLVFBnZGNabVZkcXRiVWxNR0E5SG81MUMzY3RtTlp4WWs0d0o5THJxWEdDWi1qLXQ0cENpbkZEaU8tLXljZllEeWtqZWtCbVNnXzlIc2pYY0tPd2o2cnRvd3g0YzZrNjQtVnfSAZwCQVVfeXFMT2ZiUmxWX2wxbl9pUmxWa2dvTXlPYkI2SUZlWVY0OWUzVHBJRkxRQkdBd0FVd0hnSFFyc3lvWkIwRVo5eHhPRi1ZV0NmbTNPb1d4SWR0UHpPV2tjRWtkZDhFOUhBUy1TbTlXQlBEZjNvbURfOWVYeVBMN0g2bHI0V211UW9MdVBIbklLUGc2ZjJwMUFpYmFvYmV1Mm1fWkNMMjg1dkFpM3k3eEZIdUI4eHdqVXpjWkRRVVJKY04zb2s4aWh3M2c1MFY3TGxNRjFzRDF6ZUFzNENvc2VoYU15YTM0Umhpak1ad0dtVVNuc1UydjFqMDhpc0RPdUo5QVB1ZndoVDR5Zy1taWYzSWtwVmNSUWNSZ3dkNzk4QVE?oc=5",
-      "published": "Sat, 19 Dec 2026 11:23:14 GMT"
-    },
-    {
       "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hakNxOUc4alJpRldyOHFHVDZlMktCNlM1SnNLME14YTVSRFhtbktRYnljUzNGVTQwNmIwdkw1Y0twaW1PTTdmTmRrTVFKZUJKakh6S2Y2RW9Ob0xJV1lmbTlaa3R1WlVIQ1VGZk43UV95cDRSMUJfSHJ30gF_QVVfeXFMTW8zY05sOVRhdV9UTlZXcHgwZm51NnBaOURzZGtNS1FwSmd4aGF2OHBBcFZXalBFVXdGVnc3cEFIellkQXBmODFCYUEwVFlYQlFOODFiM0ZBN1FiTWhudXFGc2h0S00wQXhDeVVoRTZIZEdvT2d5TXdWSUVjb2VuOA?oc=5",
       "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Can Nifty 50 climb to new peak amid Santa Claus rally 2026 buzz in Indian stock market? Top 3 factor, 10 stocks to watch - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxOMGxRWVMzWVlLcTVtREU3bkJTcXQzQWZqTS1pTVc5dDBkR0FUUTBRVkxUa3pENlRkQld1WU1wNVpLVEFBdllmUWdDbGo5R0tZS0x0R3dIeEdBTWpQdi1zLVc1VmFReTc3dE03VW8zYldUem45OW1JMkIyRHFDenZTMVFZRDI1X0hwSmEyOU1OLXJQTno4bGxNT0sxYjNJc01hVWx2MUwwaWpWaUVNQm9MQmVuT2hLVFBnZGNabVZkcXRiVWxNR0E5SG81MUMzY3RtTlp4WWs0d0o5THJxWEdDWi1qLXQ0cENpbkZEaU8tLXljZllEeWtqZWtCbVNnXzlIc2pYY0tPd2o2cnRvd3g0YzZrNjQtVnfSAZwCQVVfeXFMT2ZiUmxWX2wxbl9pUmxWa2dvTXlPYkI2SUZlWVY0OWUzVHBJRkxRQkdBd0FVd0hnSFFyc3lvWkIwRVo5eHhPRi1ZV0NmbTNPb1d4SWR0UHpPV2tjRWtkZDhFOUhBUy1TbTlXQlBEZjNvbURfOWVYeVBMN0g2bHI0V211UW9MdVBIbklLUGc2ZjJwMUFpYmFvYmV1Mm1fWkNMMjg1dkFpM3k3eEZIdUI4eHdqVXpjWkRRVVJKY04zb2s4aWh3M2c1MFY3TGxNRjFzRDF6ZUFzNENvc2VoYU15YTM0Umhpak1ad0dtVVNuc1UydjFqMDhpc0RPdUo5QVB1ZndoVDR5Zy1taWYzSWtwVmNSUWNSZ3dkNzk4QVE?oc=5",
+      "published": "Sat, 19 Dec 2026 11:23:14 GMT"
     },
     {
       "title": "Indian stock markets cheer interim US trade deal, Sensex jumps 300 points in early trade - DD News",
@@ -119,15 +104,20 @@
       "published": "Mon, 05 Oct 2026 07:00:00 GMT"
     },
     {
-      "title": "Global Markets Today, Dec 19: Nasdaq Surges 5.51% This Week, Oil Near $90; What It Means for Nifty - NiftyTrader",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPNGJNZzFocVB0cHpkLXRSRzN3VUl0bmkzLUE3dG1wbEdqajY1S2xTcXlndmZuTHRsd1pJUXM5alM5d3BBS0t1VFBFZGN6OEw2VVBLTXpJdUl5NTJ2MWt5X09wWlIydVRHRFJmUWdpQ0hfZ3M1VXpWZ1FEZ1FXcjJuREVB?oc=5",
-      "published": "Sat, 19 Dec 2026 07:38:50 GMT"
+      "title": "AI is not the only threat to IT stocks; GCCs are eating into market share, says DSP CIO Anish Tawakley - Fortune India",
+      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNeEM2ZnhEdVBzVXU1cGxrQzJoV0pySDFNT19taTA2eUpIek9IUEY3QzA5MFVzOXRNTkFtaVJGSFYzYW9vWVR6dmVDRWlVekJ6eFQ0ZHpjYWxsTERLa205ZWNjYmlwSVN4UjZ4S3lzOUFyRnFVVjlHaHdRcWMwdmpMcWNEYXNEVEY4M2FqY1NUWWNRMXh1c2JUNVk4U1hJQ3JOVUxuanlFa3BlTWcxTGVDNkxxOWRVbEpkbVlKOHdOWWZfRXBqTE1wMThrck16U25ZaDdidjVwZmxxTEE5dkVDeFc2X0jSAfIBQVVfeXFMTWM1OG5mSjdXSnkyMHg3bVJSSTVNTmRTVFNOYXhWalhCTERLV1RuOWZHWWo3N1NNV3RVOVU0cC1rTWw3ZVJmdVU4bzNxS0Fkcm5GdmJIdTdPU0tlb1d4WVpVUzI3MWRPRGJTSV9VTUxBVGgtWnBMdUxjSHVHOHFyQW1Gcm9DRDkyX0ZkZ2pBY01OZGNKUzQwOG5tTTFKX2N0QWlnYmJGVlozZE9VR1Z3TGVUSHJjZTRoczBhcGVwMmhhUkE3d1c5c01MeExCTlJSSzc3anNvemExa0xSUG4yV21JQS1xMDhFVWF3dERWaG5hX2c?oc=5",
+      "published": "Sun, 20 Dec 2026 04:57:38 GMT"
     },
     {
-      "title": "'It Scared Me A Bit\u2019: Trader Points Claude At 10 TB Of Indian Market Data, Reddit Isn\u2019t Convinced - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQWXBVWGpfTkROUWpUTk5zYWg4bHp1TlNsNThfUU1tSGx1WDd5cHJheFlTYTIxTFdkd3BhMjJ4Z2lkeDJ0Y2lpenEycmZ5WVRHSWZmOXhvT2tGVkQ0LUR0LV9TRzdmeHdxNnlBVWVOeVpfamRkQ1hJWk56VjNncUxkd2hZZVpaN0JwbEZ5TVBhLVhmQXdLSllVMHJWb21xQWVTVjlfU21BS2ZBeGtDWVhHWjNfNzhNdzlTTVc4TWZXcm1KekxjbzFwbm1ocU01Qm52X2hR0gHbAUFVX3lxTE5VN3VoOWN3WDB2eHB6NVlxc2YwVTVXRVFxOURxTFdzQVp0azRQcXVKNl85S2lwRF8tbk5mM09rTVNVRFRXemZKOGdWRlFLd1pwU2ZPN1ZsaXl4Wk5ZRXFVcGNONUg3YXVXMndwT1NLeXI5SXdRUFFRajZhOEwzd2dBeUJLYU5fRndYbkJPNlRUS00xQy1BTGNaOW5la1I3UU9KYzhkb041b1hNVzJ6N1FsNERISTlKeGVvcnRhQWE2X1RaV3h1RHNQTl9NMEdrU2M5TF9sMkNrQzd0Yw?oc=5",
-      "published": "Sat, 19 Dec 2026 15:51:35 GMT"
+      "title": "Stock Market Today: Gift Nifty, India-EU Trade Deal To Gold Rates; Five Key Factors That May Drive Sensex, Nifty 50 On December 17 - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNeElFcjJCa2x4TTlzTG1GOXZPcjBlQXRYVElvb1Zpdko0aGZQUTloTXJzLUhjMERRYk9kSE9KV3FIQVFYRVd6dTE1bU85UjhmRFZtRkI3X2p0MFNlVEs2QnQzTlcyOXF0UDZqYWxCcmRIdHo2ME5uOW10SE1sMERqMTJKcHFXb3Z6N19CV25ZRXkyOEVaN2otTk9fMDNDU3lDNmZ1S2FOdHMtLWVBZXJEd0pjTHVhUGJHLS1IelB1MHBzenpkcmVWb002aHE4ekRxWUkxOUlvdU9fVTd3ZmV6dEc0MGpFVElJSzVDbW1WZGVZOV80VHpzZEU4UlVOQdIBhgJBVV95cUxQaWNreE12R0E1U0xkYmM1dHE3SmRheXI2T1YydzNwbVNlenVWTE5TcnRUYTJYT3NDeGFyVF9XSjJFM3E0Q0UxMk1JZXdIZEM1XzAzell6MGlWOUZDX3p2ekRqWVI5UnBDdzM5Y0pManE2LVdHUTM1SlJRVHViaDRWRmltT3dnYkFkX0tUY2FUeEFZUGFrMVZITnRKSndFY0ZfVlVWOTVzM1RuZHFxeElMX0YwVE5WWmh5SjFIcjY1NHVfc3FteEUyRHdmWnpydGlhMzRqNzJ4SzM1dU51WTdtS2xsTXRmUVdBbExpQWxYcHN3TDVhUDRQTWNXdk1GeERUMkoySjRR?oc=5",
+      "published": "Thu, 17 Dec 2026 01:48:05 GMT"
+    },
+    {
+      "title": "Stock market outlook today, 18 Dec:Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNTnBwZ0NHd29HajN2Z0ZiNEh2cVBpQWRvVUNaMjBzSHdWSjg5RDlWbXhzaTc0amZYYTVObEl3SHlodnJGbWdESUViWlYyWkFWQmFQVDdpaF9pN05ZTFUxMUkyOGVEOWNuRDNERGNHN0Z5X3JKb2x6NHVERFhTRF9uNzhTSWdhR05BYmp3Yzh3Wm5KVllKdF9Kek9yV1dtNFVoQU84THQzMVd4TF9JU09SWU9HNTg2ZEJnSjMzWTI0enpmMTBKb1JKUlEzLW5FZlBPR0s4MjZKNXJlYmVBbWZTVVFvb2RHMlQ1cG8wUHRTaVVVUFJqZXNQakNqVUtwNGxOSWFrWGVnckJkd9IBjwJBVV95cUxNNlFOQlBwQ2hLSVFVT05wRXFWZm9QMlRRU1IxQi1ES3piTUpydWRGYmxJSEctRlRBOVVNM2ZUT3h1SV93UW9WbngwMzM2MzhiS21Waktna1FLQmRDM25OWUhGUXlkMUNNNTBSaHRfQ0xsMjhtamFSUEdXaGFKX1R1cTFfM1VhXzRSZWpoRGIwcFBRZ1RLV0pyTUg0MjV5MGg2RlVKbng1RUphNVZDZGhHQ3F0eEJrcXJxWjFLZ0dGTkhNTHNlN2ZlZ3czczB3d215R1hQRUEwRmRBNDlDOEoyal96RVk3Qm1sM2JqS28yUk9KUzVRMDhCZ1JoS1pEcUtpZWpzN3FldEZhVTAyRkZR?oc=5",
+      "published": "Fri, 18 Dec 2026 01:06:21 GMT"
     }
   ],
-  "last_updated": "2026-12-20 00:20 UTC"
+  "last_updated": "2026-12-20 05:27 UTC"
 }
