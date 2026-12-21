@@ -43,34 +43,34 @@
     "pct": 1.46
   },
   "Nikkei 225": {
-    "price": 60482.35,
-    "change": 716.39,
-    "pct": 1.2
+    "price": 61176.45,
+    "change": 694.1,
+    "pct": 1.15
   },
   "Hang Seng": {
-    "price": 22006.64,
-    "change": 133.97,
-    "pct": 0.61
+    "price": 22176.22,
+    "change": 169.58,
+    "pct": 0.77
   },
   "Crude Oil (Brent)": {
-    "price": 87.8,
-    "change": -2.22,
-    "pct": -2.47
+    "price": 88.43,
+    "change": -1.59,
+    "pct": -1.77
   },
   "Crude Oil (WTI)": {
-    "price": 80.69,
-    "change": -0.56,
-    "pct": -0.69
+    "price": 81.38,
+    "change": 0.13,
+    "pct": 0.16
   },
   "Gold": {
-    "price": 3677.9,
-    "change": 0.0,
-    "pct": 0.0
+    "price": 3679.0,
+    "change": 1.1,
+    "pct": 0.03
   },
   "Silver": {
-    "price": 43.14,
-    "change": 0.39,
-    "pct": 0.92
+    "price": 43.38,
+    "change": 0.63,
+    "pct": 1.47
   },
   "USD/INR": {
     "price": 92.29,
@@ -78,9 +78,9 @@
     "pct": -0.0
   },
   "Dollar Index": {
-    "price": 106.39,
-    "change": 0.1,
-    "pct": 0.09
+    "price": 106.28,
+    "change": -0.01,
+    "pct": -0.01
   },
   "US 10Y Yield": {
     "price": 4.98,
@@ -94,6 +94,11 @@
       "published": "Sun, 20 Dec 2026 04:17:00 GMT"
     },
     {
+      "title": "Stock market outlook today, Dec 21: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNa2NYTUctVkxuNmxwOU9HeXNEQnFDVGJQZzlZQml1QTBKSmRlajhJSEpkQ1hmTVdWb1VIQXRuUk9RR1NIME5ZeGE4VGNELWsxUXlkSnJCUjBSUTlTeklSZXlDSWktdlF2LVBMZk5TVU5xWDAxQmdOYUYxbXZEMER1bVdNOFhWbnRZU1E1VnVkTzBDbWhzSkRNbVRJbzd3czV3QTdlZ3VmOW1uUXVJdjNyd0dwbTB6MGd3ZHdLZ05rWG00bS01WUM2bTR5V1hQMW9PWk9PWENxN1Z6R29NVndlQXcyOHk1VmsxSlg4cDRHYTV0b0JyMTZraDN3QWg0NW92eEhQdNIBigJBVV95cUxPRGhGMUl2Mi1mZnkxdXQ5X2RXVnpIa0N1dTZKbGktSGJrZ0NGRk5RTU00Q0lzSGFyS0tDX3ZVVkgzU3g2Z0ZBeDVwNU1oYkpKWXM3NVFCWXdJa19NZnItN1NINkxvZkZXbHpDb3gzOWYwS2YtS1M5cFNBVkNUOHU0bkJxdUtWZTE0RGs2Nk5zZk1YNFNFOWZqREhyMnNIU2NuU0hkeWVjVG9xaEJ6LUY0YXBTM2lxdHl3T1NTeVY5czItejRRVndPLWhXa3psalJpbVhCYnh6TjFuVnBLdHNKZlR2Q3NRQ3IzQzVhOXFZTERid1l1UFlkTHpCSDFRXzBiNTk1TEZ1Z2g0UQ?oc=5",
+      "published": "Mon, 21 Dec 2026 01:26:24 GMT"
+    },
+    {
       "title": "Why Stock Market is Down Today? Key Reasons Behind the Fall of Benchmarks in Today\u2019s Trade - Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
       "published": "Thu, 17 Dec 2026 08:00:00 GMT"
@@ -104,24 +109,19 @@
       "published": "Fri, 11 Dec 2026 08:00:00 GMT"
     },
     {
-      "title": "Stock market outlook: Crude oil, FII activity and US data to drive trade this week - The Times of India",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPcjBweXB1RkhYM1lrUHVWb2lvNmJyQmFQdnpseEdyOFZ0WUZVczNMYmJ3MVRpelMxcmJkSlVZbDNLdDdSeC0zcUtMdmVFZEdWUlQ2eV81RTBFb0JDeEd1c1IyTFN6XzgyMmZvNmZtSzFsd3Y2T0xZZnFfeW01MUhaYTluaExDMWZ4WW8xVGpLYUpLUlhCZ1VjQUV4Rks3YktBaElFa3F1Z0VnS0gxZTJFVVF4VURnUmFDakJJMUVMWmtJcFl3MV8xQ1FDSFhUUVVVRVo1S0lYQXd4cWxId0JHaWp0YWhRY0N0OWw1ZUJ6SmNNQVdNVnRQVVln0gH_AUFVX3lxTE40Q0RJR0FaZEJ5ejJFVU5CSGxyMm04STFUal85SE9PNnQtenhISVBXbzd6SFFOazg1ZnEwWUJhcVRRRUNHRUZkMXBoRFNzelQ0YVdnQ01qVkx4RlY0R0ZQc3BaZ3JabWg5UEtSTngwWHRGc1laTmxVVU5QMlZiUHpvcVluRnduOUFPUUlKMnJUUnFpdzNiclNPcWxIclQ5Zmx0NGtTYy1qajRJdWVLRlFKNXRUdVluWHpRME9QNVduRExuc2NCVWpRUjVhTG44ZWRfd2Z1X2xGUThVVjJfa2oxbFRYWFNkMHgyQzBxN3hsQWVxT1JIREhKSkxzZkxzOA?oc=5",
-      "published": "Sun, 20 Dec 2026 10:25:00 GMT"
+      "title": "Why Xi Jinping was reportedly frustrated by India\u2019s stock market performance - The Financial Express",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPbzRTRDI4aGJkUXRnLUNkNDhuMUt5WjkyNmZQNEVsS0NTekc0ZG1Oc240Rk1jc0pONUdZZGU0Ui1IVGo4M2VieThEY2JRaFBSOWJ4ZVVGaE0wRVNfVk04aFo5b0hZa3hJbkdCYzU1SGxtbTZGclBtUWJQVkl2alZiZlc5cjRQT2NibGJLWDRMNUxGc0hVYjdnUkQzbDd4XzdaZTF0NXZoamF6U2ctblkyekRQcmN1MmtVc1Z1b2picE1oUW9yNWVRQXBIamR6UDIzbDVwdlZFQkg1dVBxa1HSAeQBQVVfeXFMUFgyUGU0XzV6VmF1QmdzdlNTUDNtamd2X0Q3WlVQRWhIWWVGeGd1dng2QXE3ajFJbldSYXpEOHIwVHM2bmZuTmJPV3I5cXJtdHpQdlpuSEJGWUZteTR3MHUwbVVLR3lKak1XNloyXzc5UFZ0Mk9WX2pYR0dma0t3N0JYT1JIY04xRnZRWlA0cV9EU0p1WV9aWHFPczBVaWk5SklxYlRaei1IQWdaUGZybnJuNE95VmowZEg3UjZfWE9JNGF5SmZzSUFDWEtEMFNYNUY4d1dJcm1tMTlxdjRUM0dockZx?oc=5",
+      "published": "Mon, 21 Dec 2026 00:00:00 GMT"
     },
     {
-      "title": "Stock market outlook for upcoming week Dec 21-25: US inflation data to FII flows - 5 factors to dictate Sensex, Nifty - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxOempJWkMyVWNuaGdROE8tQ093V1RwcXlVTHZpanFydnNmNUJrc04zYzlMMVEyYjlCOEhycWttcjRpdkF2SkRyUlVQak9VNjFhcVZLcWhaVTVvUnE1bXdHdGZyM0RfQmR6TlpTdzk1ZjhuTHZhTFVEaEE3ekRHU19BN3k1SUhCVlZIcUYwRkNiYnRzNmktekl5endMLTZzT1ZUNVZVcUdweHR0TFJXY0QtWjNvN3laTDFBdUJNOUhuTGYzd2I2OEc5cF9jek5Xd1dQbUdMWXZ4YTdTM2duT3VJbkw5RnpTX2pZSmg5YURWanBtel9ZY2x6T3lZNGpUMW9rdjZUc1hmMWFub3RUZnlnX9IBlgJBVV95cUxPVnVHVGZzY09LcHdKQkJzaC1zaWNhd25ydUc2SFhjZTZBNlhhbm9VNTZMVDdIQk1vU2lKUE5ZRDU0TGNmRWpQNy1RMTktNy1hT3lrRUs2VjhmdzVvdDZ6VGxqSVBxbk9YaDhTcEhtQUExV0sxR0JrYjVqM0VLTUxDRUpETjQ1SmpONENGWXpsbjVPMTZxTExGSFZUWF9LMVlhYW8tcUtoTkxJWi1Ga1RueXl2ejlhZ3VFZERPTmszNzFXSnBpb2U4YmdDbnlSbEY2SDE5ZlEzZC0zaTA0N3NucTktejdIWnY5QjlmbURXcTR0N1VFd0hwQUxpdF9sVGRoN2VkbzNQYkFsTkRqVG95aTg3ZGtMUQ?oc=5",
-      "published": "Sun, 20 Dec 2026 07:38:37 GMT"
+      "title": "Voltamp Transformers Secures Power Transformer Supply Order | Tata Motors PV Increases Prices Across Portfolio | Top Buzzing Stocks Today - Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxNU09ZQ3pzV2lMUHpTTWZDRDFKcVBmRkNVNGJNNnk0Q3ZsajlEVDlsbk1PQUFCb2o4WDFjdEpxbzNSS09FYzZNbzg5anRjQkNKN3dMZnIxZldFaGxvLVYwNXd1dDVhWl8zWWxhcENXeWpHTXRsWW96ZDZOU1pBeE10NmxiMWdGTjAwb2tPRTBzTjYtY2RYeTBFVEp3Qk5yMTlDeFNQSkxOU0Y2aDdtRHNYN2pYSGFiMWJQT3pFYkpmZXFCTHNlYUFiYmdqdndwODNfS0gwU3N0YzJ2cXNzaUZ2a1VqSXdsUEtWaTIyMzZrQzFyMmlRM3FUeU9reEE0RFpjMmZhS2IzQ3ZzSHI3ZzRPX0tFeFRCaTFjRzdndG9GQWRfdw?oc=5",
+      "published": "Mon, 21 Dec 2026 00:30:00 GMT"
     },
     {
-      "title": "Five reasons India's stock market is sinking even when its economy is growing - BBC",
-      "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE13eUZFdTFjQUFKSmQ5OVpacTRkRmhOOFFwSU5WTUkwdG13ZGZiLUk4T3BvYUlXZi05YWRldWFQRzlaZ24xTWhCdnhLWW53bHlJYUh6aGl5UjVHUjg?oc=5",
-      "published": "Mon, 05 Oct 2026 07:00:00 GMT"
-    },
-    {
-      "title": "Indian stock markets cheer interim US trade deal, Sensex jumps 300 points in early trade - DD News",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNaHJiSGxvWGZKU2FhYm5OWDV1NEpNMXBHZk9EelV0bFlWcGlRUjhGS3ZzbGpZYTVfMDItZGF1UDl3UGZQWDhlZmFlVlAtNmtFTlZBa0YwVVZyazNYN1dPSFlLeEc3QXZSVzFsNEcxd1ZPdFNDZ0RIejZWS1ZteDFnYlBGNGhaRm9qbEJuNlRfMDh6VzU0S1RudExCOFh5eUtXRm5mNFAtbEFfbzA2VGd5VUtXZw?oc=5",
-      "published": "Tue, 15 Dec 2026 04:21:00 GMT"
+      "title": "ScanX - Stock Screener & Market Research Platform Built for India - scanx.trade",
+      "link": "https://news.google.com/rss/articles/CBMiN0FVX3lxTE1Ma2JqczJwN00yaEpoM2hGdzN6VjJkdmEzcWxxVTlQTWZjWUVDUjhrZGxvaDFUaEk?oc=5",
+      "published": "Sun, 20 Dec 2026 09:54:33 GMT"
     },
     {
       "title": "Global rate decisions, crude oil, US inflation data likely to steer markets next week - bfsi.economictimes.indiatimes.com",
@@ -129,5 +129,5 @@
       "published": "Sun, 20 Dec 2026 07:09:22 GMT"
     }
   ],
-  "last_updated": "2026-12-20 23:17 UTC"
+  "last_updated": "2026-12-21 02:25 UTC"
 }
