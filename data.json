@@ -1,74 +1,62 @@
 {
   "Nifty 50": {
-    "price": 25465.2,
-    "change": -97.35,
-    "pct": -0.38
+    "error": "single positional indexer is out-of-bounds"
   },
   "Bank Nifty": {
-    "price": 62739.0,
-    "change": -167.95,
-    "pct": -0.27
+    "error": "single positional indexer is out-of-bounds"
   },
   "Sensex": {
-    "price": 82756.25,
-    "change": -521.57,
-    "pct": -0.63
+    "error": "single positional indexer is out-of-bounds"
   },
   "India VIX": {
-    "price": 13.38,
-    "change": -0.24,
-    "pct": -1.78
+    "error": "single positional indexer is out-of-bounds"
   },
   "Nifty IT": {
-    "price": 32772.1,
-    "change": 30.3,
-    "pct": 0.09
+    "error": "single positional indexer is out-of-bounds"
   },
   "Nifty Midcap": {
     "error": "single positional indexer is out-of-bounds"
   },
   "Dow Jones": {
-    "price": 49810.1,
-    "change": 10.27,
-    "pct": 0.02
+    "price": 49782.18,
+    "change": -17.65,
+    "pct": -0.04
   },
   "Nasdaq": {
-    "price": 24736.64,
-    "change": -280.64,
-    "pct": -1.12
+    "price": 24745.98,
+    "change": -271.3,
+    "pct": -1.08
   },
   "S&P 500": {
-    "price": 7310.91,
-    "change": -38.25,
-    "pct": -0.52
+    "price": 7318.09,
+    "change": -31.07,
+    "pct": -0.42
   },
   "Nikkei 225": {
     "error": "single positional indexer is out-of-bounds"
   },
   "Hang Seng": {
-    "price": 22230.68,
-    "change": 15.88,
-    "pct": 0.07
+    "error": "single positional indexer is out-of-bounds"
   },
   "Crude Oil (Brent)": {
-    "price": 91.05,
-    "change": 0.44,
-    "pct": 0.49
+    "price": 91.37,
+    "change": 0.76,
+    "pct": 0.84
   },
   "Crude Oil (WTI)": {
-    "price": 84.25,
-    "change": 2.31,
-    "pct": 2.82
+    "price": 84.48,
+    "change": 2.54,
+    "pct": 3.1
   },
   "Gold": {
-    "price": 3628.9,
-    "change": -7.0,
-    "pct": -0.19
+    "price": 3615.3,
+    "change": -20.6,
+    "pct": -0.57
   },
   "Silver": {
-    "price": 41.79,
-    "change": -0.13,
-    "pct": -0.32
+    "price": 41.58,
+    "change": -0.34,
+    "pct": -0.81
   },
   "USD/INR": {
     "price": 92.78,
@@ -76,9 +64,9 @@
     "pct": 0.52
   },
   "Dollar Index": {
-    "price": 106.07,
-    "change": -0.09,
-    "pct": -0.09
+    "price": 106.12,
+    "change": -0.04,
+    "pct": -0.03
   },
   "US 10Y Yield": {
     "price": 5.01,
@@ -89,7 +77,7 @@
     {
       "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-      "published": "Tue, 22 Dec 2026 10:29:17 GMT"
+      "published": "Tue, 22 Dec 2026 13:29:57 GMT"
     },
     {
       "title": "Why is market down today? Sensex crashes 1100 points, Nifty 50 nears 25,300 | 3 reasons for big fall in share bazaar - Livemint",
@@ -107,25 +95,25 @@
       "published": "Tue, 22 Dec 2026 01:46:17 GMT"
     },
     {
-      "title": "Why the Indian Stock Market is Falling Today - Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNelBnU0o1NE9IS0JXYThKTEtRc3l0T1M3cndGUzV5dTgycHduU1dYUy1FajV0amEwc2t6cFNqbllxWV9ibGdCNTlMUGFYWnQ2eVRBX2tqeWZwZ0FwVHFJLWNMeFZpZkY0eFlOX1VjQWdVbW1oNXBUVDlialJ2NkpsZ0VzUUVwSjRDX1hTSkVpbW9qcVE5SEcwNjVYbERNVDRMRllRQktRZExPTlNKLW1wZHI4LWk?oc=5",
-      "published": "Tue, 22 Dec 2026 11:08:24 GMT"
-    },
-    {
       "title": "Indian Stock Market Today: Sensex Falls 550 Points - Equitypandit",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDhqV1AwODhsbTBUTmlxaWtXemJVSGZwZl9iNlB1bjhxblZiVk9PWGh5MUFHcDBiTnR0bmttM2xMZUlrWllSOTdKMEhRaVFLM0d4cmFJSEFPRjJZT3hISGExSG85bDE0a19YQmF4Y3VQQW9ZOWR5QXNJajlJR1owV1FFbnpJdw?oc=5",
       "published": "Tue, 22 Dec 2026 05:09:00 GMT"
     },
     {
-      "title": "Sensex sheds 1,484 points, Nifty drops below 25,400 amid heavy selling in banking, metal stocks - DD News",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNWks5WDVwWE9ULWNmYVItRHFralBSMTNFeEFBWXlTaFNBWnUxVkxPQnVQUTgzTlVEOE5hSzF5OUhTR1ozblZIUndqZXRCcWxJN05nd1NocTZmMVFKZGZ3emRkSXoteTlrMVB3b2FWNUpkRkc0VTRPcUZnc05ZV1o0VnR0QUdXWGJPcl8zYlBJQ1cyT2VaX19GNmZkNVpiMmxSb09hdC1hcUcwLWNMLUhQZl9rblZBX01H?oc=5",
-      "published": "Mon, 21 Dec 2026 19:39:20 GMT"
-    },
-    {
       "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback - CNBC",
       "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hakNxOUc4alJpRldyOHFHVDZlMktCNlM1SnNLME14YTVSRFhtbktRYnljUzNGVTQwNmIwdkw1Y0twaW1PTTdmTmRrTVFKZUJKakh6S2Y2RW9Ob0xJV1lmbTlaa3R1WlVIQ1VGZk43UV95cDRSMUJfSHJ30gF_QVVfeXFMTW8zY05sOVRhdV9UTlZXcHgwZm51NnBaOURzZGtNS1FwSmd4aGF2OHBBcFZXalBFVXdGVnc3cEFIellkQXBmODFCYUEwVFlYQlFOODFiM0ZBN1FiTWhudXFGc2h0S00wQXhDeVVoRTZIZEdvT2d5TXdWSUVjb2VuOA?oc=5",
       "published": "Fri, 11 Dec 2026 08:00:00 GMT"
+    },
+    {
+      "title": "Sensex Today Trades Lower | Nifty Below 25,500 | Kotak Mahindra & HDFC Bank Top Losers - Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbTVwcDE5WGpFMHUwbVE3NERoYWFuaFJ1TmZzT0xSVnB5QzduVWJaX3RZV0t6RTJTbzFBVHNoM2h2VF9TSFB4THJuVUFpM19lQ2dKUmNpLXpTQ0wtM29NZ1RfTTlXRVROa2VudU43bmU3dWlRdW5IR3BJN3ZhYXZabzVVMWpNT2dUOENrVWtXOHQybVl3bmNDbW5LbVZ0ek1mNnVJd0x6cU5idThZcUFYdFZHOXR6Wm1mS3pxZWV0VnRYR2NoQktUR211Q0JHd3NOd0dfMHFzVVNIQ1U?oc=5",
+      "published": "Tue, 22 Dec 2026 04:35:32 GMT"
+    },
+    {
+      "title": "Sensex falls 446 points, Nifty slips below 25,500 as crude oil prices stay above $90 - The Indian Express",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxObFU4YXd5ZWhVeVR0OGIxaEpaYXBiSjBQZVJwNTIzcHEyNzgwQWMxSllyZVRGZkhTVTRuYW1zNXpqcEwxakZJQ2VnRmdvSWRydmIyeHctTEp4ckh5SnFOZS12ZkU0VzIyQWJxdDJBc1lZa2JZZmVJd0d6RHF4RXBBWXQ3bXhYSHE0UDJIZ25sMURvQdIBmAFBVV95cUxOODBQQmp1SzFhQUdCTVNxRnNCV3k2U2hXcERyTDVuVGVEWng3d2xnMHFXV1pOTXBoS0lfdXFsSWlxM09uSVRtZENZTlNDNEJpc0JrMWJ2TjEycEtMSnI3NEVYRHA5OUFIMEIzOUl0WEVtbGMzdkhTdEJlbC12RUFKOGRrT3pzRDhhVC0wYmMxU2hVbERBTUllTA?oc=5",
+      "published": "Tue, 22 Dec 2026 13:22:02 GMT"
     }
   ],
-  "last_updated": "2026-12-22 15:35 UTC"
+  "last_updated": "2026-12-22 21:01 UTC"
 }
