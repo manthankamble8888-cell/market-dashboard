@@ -18,19 +18,19 @@
     "error": "single positional indexer is out-of-bounds"
   },
   "Dow Jones": {
-    "price": 49781.23,
-    "change": -18.6,
-    "pct": -0.04
+    "price": NaN,
+    "change": NaN,
+    "pct": NaN
   },
   "Nasdaq": {
-    "price": 24745.98,
-    "change": -271.3,
-    "pct": -1.08
+    "price": NaN,
+    "change": NaN,
+    "pct": NaN
   },
   "S&P 500": {
-    "price": 7318.07,
-    "change": -31.09,
-    "pct": -0.42
+    "price": NaN,
+    "change": NaN,
+    "pct": NaN
   },
   "Nikkei 225": {
     "error": "single positional indexer is out-of-bounds"
@@ -39,79 +39,77 @@
     "error": "single positional indexer is out-of-bounds"
   },
   "Crude Oil (Brent)": {
-    "price": 91.19,
-    "change": 0.58,
-    "pct": 0.64
+    "price": 89.86,
+    "change": -4.04,
+    "pct": -4.3
   },
   "Crude Oil (WTI)": {
-    "price": 84.26,
-    "change": 2.32,
-    "pct": 2.83
+    "price": 83.18,
+    "change": -1.16,
+    "pct": -1.38
   },
   "Gold": {
-    "price": 3614.6,
-    "change": -21.3,
-    "pct": -0.59
+    "price": 3613.2,
+    "change": 5.9,
+    "pct": 0.16
   },
   "Silver": {
-    "price": 41.64,
-    "change": -0.28,
-    "pct": -0.68
+    "price": 41.38,
+    "change": 0.4,
+    "pct": 0.98
   },
   "USD/INR": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 92.79,
+    "change": 0.41,
+    "pct": 0.45
   },
   "Dollar Index": {
-    "price": 106.14,
-    "change": -0.02,
-    "pct": -0.02
+    "error": "single positional indexer is out-of-bounds"
   },
   "US 10Y Yield": {
-    "price": 5.01,
-    "change": 0.0,
-    "pct": 0.02
+    "error": "single positional indexer is out-of-bounds"
   },
   "news": [
     {
       "title": "Why Stock Market is Down Today? Factors Behind the Fall of Equity Benchmarks in Today\u2019s Trade - Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFByWE04WVJrYm56SnV5ZjhHRjU5ZnE1SmNmVXpnenQ4V0FPODFLR3ZyNEJOVXdFdVVPVUs0V3pVT3ROdVhkRFNlRUVNeFVvYjEzZVhkbVBnTm1XNGRpRDhUNFhJejRoQWllQmVDWTFtQjA2WlMzLS1xTDA5ZHg5UQ?oc=5",
-      "published": "Tue, 22 Dec 2026 22:26:51 GMT"
+      "published": "Wed, 23 Dec 2026 06:36:36 GMT"
     },
     {
-      "title": "Why is market down today? Sensex crashes 1100 points, Nifty 50 nears 25,300 | 3 reasons for big fall in share bazaar - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxQN1c2TE52eUdpMU10eXRRVTZpeXdIWUwyeHVvZHc5bEFJSjA4U1ZsQWt3Um9lUmdCakNrc2pTOHdkOG85Y0p3NXJmUWkyOVZDU3hLcmRKbFM5eFNEd2VNSDlLQWl0SjZMV29JTXRjdzNYQVVGTS1RSEZ6MkRiUU1WejFRNlpJQXdNTkxLN254dExxd29reHRiVktwY1RkU1ZUTllTZzBZOHh2Tk9KSjdHZTBYcGJlcG1laFlFZmQ3cTI4QTcxR2ZNR3cxUGVKTDBidkRWOUEtZ3N6MzhzcGE2bW9Dc3QwSnBTc0pETkFsaVFjY2M4VWl2dnp1Yy0tVXN3OThoby1KWjEyd1nSAZACQVVfeXFMTWw5ZUtCVVFuaGpoN0pxNEszS1VTQmVjVnJRZEQ0OFU1b2xlMUljblFPSFFDSFB3MTZhTGZYUTZjbm1ZdlRKYTBkUm4xdlVmTDRhVEJHWkxCNjZyZXh3ZEd0NUpaRkRYRWR4ejVjOWRpQzlFOFQwTGpOTllFX2p0OGNCMWR3Q1FTVzl0Z01MZEYwd2hKTWEwLWdqWWtIWFUtaDRKUHFLdmp1czNVd1BLcEtmRXFPTklqVEFYYTBUc2E2V0pGUkJWN1E4QVNSb2x0YUZwTjRES29HeWppWXY5ZzBxdWt5R01zMEstSW90ME5KMGdSaVRUUFQ2U3JSVnBOc0VJMWVlX0NMeXU4ckpqbFQ?oc=5",
-      "published": "Tue, 22 Dec 2026 07:57:04 GMT"
+      "title": "Indian Stock Market Today: Sensex Drops 308 Points - Equitypandit",
+      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbEVGQ1JUaU5qeWU2OWFINllZRmE0R2p5Y2FlVnIyeW02YzZya2dNX3ZsREpZSDJsZEpJeG9HblYtYllYdmRMMUxtOXowdlo4Wk1ZS3Raa0xOSUFPcXZDN1JvWDJ2RzBucFI2cVh6YTJsdl84TWlQeTVqWmhoRjFXZVJvT1NDQQ?oc=5",
+      "published": "Wed, 23 Dec 2026 04:57:00 GMT"
+    },
+    {
+      "title": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxObHBybVZOZHQ4Q21BYnc3MzA1WFBQZEJwM19DVGVTcmJBNUFaQUU0WGU3akd5NEJuWk0zU0dwRHVnUXlzM2EwRE9mM2ZxaGdJcGY3OGhNQ1MzNnVnaEx2blBBZG4tZTNZQlBkUC1YMnlldDFNVGhGOVdkVVY1bFBuZHhMWUlZNV9EMGplUEMxdjZOeDZBYUVheDNOM3lvQlYtR3NvUUJDaE9telNuLUdscjFWM3FKbWdvb1ZZdzU3ZHhGc1hMZEJYWVRhSWJkUUM5eW43U01BSS1BR2hCbzNoMV9JNElrNXlvWUJ5czVNRlJPUUliR2lVRko2SU5nMl8yS2xSUNIBigJBVV95cUxPX2lCZHczX0R6Z0ZocUhKTS05VF8wZzZGbkFldXUxTlZEVnlSQkdraVJldndLTVpkUnFGSFBHaDNzRmM4TnV0MWlVSmVpRGpwbzVhTzIyYWxwa0JXdVF6d3M5QVd3LS1lb0twNWp5MVdRSXdzdW52R1did0RrNF9xR2NuNzVxVjFfMjRLZ1FzZ29RUnRoYkpxem1xOGpza29PNXNqQjh3c29ITHNwOEdmSTYtU3ZsNVgxNFJxWjByclM4eGNtSlRkanpRd0dROXVON0ZkdGo4VU1Jb3NnWUxXdllnaE9FeHlmQk9uU25VRkRqNzdmWTFuWkg4UUtZdWZPQVZQSUxvd3Jrdw?oc=5",
+      "published": "Wed, 23 Dec 2026 01:22:03 GMT"
+    },
+    {
+      "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows - cfo.economictimes.indiatimes.com",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWGc0MFNjazJvMVFyVEFqcGVqM0swVUc1OER1T2p2a3BIM1UtTkFxYnZGVkVlbXhVb2N2ZmtydEZCT1dwQlVzSzNFaGtBekVoNkw5WGFpRHZsYW1UVVFiT3VDSGNOcmNWOXJiRGlCZ1htcGdRS19qMmdYM3pLdDhzSXl6T3FZS0RWRENDMDVQYk9XbUZxeGg5Sm9oOXhNdHFWMlRUVHRtenQwTUs3OTk0M1dfeFdHQ1VLQW9NRXVSTXRvcERYMHJVcTNNS2J5YzNXLTc0X291MTJNaXhWY1EzSUdn0gHgAUFVX3lxTE9iSURmMjFsVDl4c0FBeDBhcUxqM1N2RUFPOTRieVBjQjZqQng2bmhURkJjejhWUlI1ckN3WEs3TTl5VVZfWmQ1SHlHN2tTam1QWTl1MnZFX0pScG14bXlna0Z4RlkyVXlVaEdkQWk3VWZBaHNNRlQxbkJ4Tnp3bEdpQ0Y2QjFNcU96a0xxX1JaTVd2dGd0OVRhekkwZWZRaVZyekNIOUVrVS1FVUxJdEdvRnhwSG9fTnVSbmlHUEJIS3Zmalp5SXd3eGNDRER0QlhmSlFBWlZOZENxN3ZOVjVz?oc=5",
+      "published": "Wed, 23 Dec 2026 07:01:52 GMT"
+    },
+    {
+      "title": "Indian shares subdued as oil rise dents sentiment - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5",
+      "published": "Wed, 23 Dec 2026 04:18:30 GMT"
+    },
+    {
+      "title": "Sensex Today Trades Lower | Nifty Below 25,450 | Tech Mahindra & Asian Paints Top Losers - Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQcnFHcjExS2RkQmdhUXExUHAxajhWYXRPMnVVVmNLVWtpYXNyMUNMWnUyNmRoel90bGVJd09EbjJrY3RfeHdrQzRTRXJwZm1ZR3ZIWTZGaXZoSDhQLWIzWG5pZVg1TVB1UlBHcW5HZHUySlkyWDNnREUzR3Z6bDhKc0dPUDBZRzhNY2pwNTA4cVQ1V09PUXQzdXlveFRodkFFYjlSV3ZJVEd0ZFFHalV4OVVxeDVIVzVyZVFrMXR0cl9PV242MExYUFV6WjZkMVN6a2FiLW8xcTdpaTVJMk4ycHh6QzRSSTVfcnJ4WERxTzk4TVBnNnZOZ1p5Snc0RzZxOVJZZm1CMVhuMzQyYy1ZWDNCdk9PMWJlNG5mZ3lqVW1Fa1diRGFyYWc5enZwM3c0RGFrczI5dDM4MUdIRXI2am5R?oc=5",
+      "published": "Wed, 23 Dec 2026 04:50:47 GMT"
+    },
+    {
+      "title": "Rs 8 lakh crore wiped out in hours: Why is the Indian stock market crashing? - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbnRUb0N6SFBRQmVBSjZWVTNjT1FvM3FiQ2cwOEppQWQydmYtVTl6dVY4MHlMUE81Ulo5ODVDeXZDRjF4Y2lfeVRXLTVFWlRybUVtbGt6T0JHTGhaWk1tajhoZEdSRlMwNjZ6dTNHX1l6aEJMRW5wRXlubmhLbm1rZ3JRTUNwczVlbEUzbEY3X0hmdDhHbmoxcEV4LWJFWkJCVl9vb2xDNVVNZkJ00gGyAUFVX3lxTE1GTU5lQkVnQWZJMThyNmRvcWd1Z0FXMUFqcURTcHNMaFlkNlQ2VFBIUVF4SzUxcDlxSllJendOQkVhLXEyQ0pBNmZoTTc0MTVKak5pUG9CNVdaLWtpOWpSY0d1V1FPTUtHVHczRFRjT0ZpUjJTV2hmWGRZdnY5QWNrRWM0alBKdGw2eTlNQUF0T21VRlhrOVBEU1pDME1tUWl0ZTE0ZTdOSjdTdktYV1k2Q1E?oc=5",
+      "published": "Tue, 22 Dec 2026 08:03:46 GMT"
     },
     {
       "title": "Sensex tumbles 1,000 points: Why is stock market down today? - India Today",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRnBQZ3dOXzk4RjFiU2EwUEFfblRfcFlabEZObnRVWlktelplX3Ffd3I5YzZyalc1bkdLbk45VHBOeDlJX2owZmc1bktLb05rM1ZHOEd6djFucS1GcFdqM2x0U1pYMFVlZGZRYXFzSDhuQXBObU9Hd3BRM1J2ZWpOZ1Q4YV9ZQ3h0cXdoQlUxaV83Zkx2TU1QUW04a3g4M2RWWWpFQ1NpcW1Odm5MRW1waThqaEN4bVBlZ2JtUmxDOEhPNXAyU1FtQloydV9rZ0V2emFfc0gyeVROVzlEdjVpbnEzYWJYYWpSSGdPRlNFSdIB9AFBVV95cUxOU3VQV19ISFRSRmJjWnAycUdnVDN4bTJMUk96cGNhaDVKQVVSTlRobU8tZkllWFgtWFlvSUswa0R2LTlDbnZvWWcyTE15Wm9rU3JXRWtiTWdfMGZLcUx5Y0VTSkFCZFhUYTN6RjNxdXZ3WjM4TmNHX1F5a29oS3Iwb0hodFl6R2g3TW5HTmpJVWNXdUc3WGpYLWhvQi1kU3V4NVp1R2tYVF9IZVc0ZndhSldxb29LckczcHB6OGJ1eHJsUWhpUDEyWDZLWllqS0hoNHE0RTdOVUJBY09OcWZldDFMS3FTa1MxbzVjd2lOV2VDMFRN?oc=5",
       "published": "Tue, 22 Dec 2026 06:16:59 GMT"
-    },
-    {
-      "title": "India's year of IPOs: Who reached the stock market, who struggled and what changed? - Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPOEhKaUNjUGp1QXd1R1RnakpDNzFxUUloQXdFbm5EWkNKREI3TUNKX2t6R3NIOTdyc0hBNlZEeUtyVkZIdUJlY3A3QXpILVBsUnJaNE04Y1VrX2pJYjR6ckFEVE1LY3NWVEpXN2F4UHJFekNEb3l4T0lTeVlxSzlYWHhKdE5EWl9talRLQlZzcWY0QWgtZW5hWW1PV1M4WVppaHVieEQ2UHk2emVK0gGyAUFVX3lxTE9MREtpOERyRXA0T3ZNZlNELUJXVjVNdnhHYW41c0xaTVV0U2FLWkNndUtjZGZNYUQ1TFZ3dmpHRU9SV1RYMXZKamdOcDJGSzNvaWg0VnRLN1BiNFAtQjljd1VpRi1DandsWEFRWEk3YVRMS0lVbGZDb3BLWTJGWEdaTXJqSFZxejVIMTF4QXBTckduNGpsUy1LcVdpaWVPRk0wSi00Q0s4MlFKcnBqeFBaUHc?oc=5",
-      "published": "Wed, 23 Dec 2026 00:03:21 GMT"
-    },
-    {
-      "title": "Indian Stock Market Today: Sensex Falls 550 Points - Equitypandit",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQbDhqV1AwODhsbTBUTmlxaWtXemJVSGZwZl9iNlB1bjhxblZiVk9PWGh5MUFHcDBiTnR0bmttM2xMZUlrWllSOTdKMEhRaVFLM0d4cmFJSEFPRjJZT3hISGExSG85bDE0a19YQmF4Y3VQQW9ZOWR5QXNJajlJR1owV1FFbnpJdw?oc=5",
-      "published": "Tue, 22 Dec 2026 05:09:00 GMT"
-    },
-    {
-      "title": "Indian investors pull out from domestic stock market as foreign capital makes record comeback - CNBC",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1hakNxOUc4alJpRldyOHFHVDZlMktCNlM1SnNLME14YTVSRFhtbktRYnljUzNGVTQwNmIwdkw1Y0twaW1PTTdmTmRrTVFKZUJKakh6S2Y2RW9Ob0xJV1lmbTlaa3R1WlVIQ1VGZk43UV95cDRSMUJfSHJ30gF_QVVfeXFMTW8zY05sOVRhdV9UTlZXcHgwZm51NnBaOURzZGtNS1FwSmd4aGF2OHBBcFZXalBFVXdGVnc3cEFIellkQXBmODFCYUEwVFlYQlFOODFiM0ZBN1FiTWhudXFGc2h0S00wQXhDeVVoRTZIZEdvT2d5TXdWSUVjb2VuOA?oc=5",
-      "published": "Fri, 11 Dec 2026 08:00:00 GMT"
-    },
-    {
-      "title": "Sensex Today Ends 446 Points Lower | Nifty Below 25,500 | Bajaj Finance & Bharti Airtel Top Losers - Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPQ3pZbHRGZ04zTkJjWk80VzhISUMyd3E5UngyUy03UWVFSXRsRjh1WHFwZU9zRVBHRlNMTktPT3lzNGRfSzlaZ2k2aFJtVWNRbWNxTjhPbTM5Z28xWWxWT25pY1NONjQyRXhPcEJpb2htdndVV1VlUk1qLTdwMXZuWmM5OWFHcVBBRHBlNWJqc1psTFpFRTgzYmNiSEdYMERpR1FJdm5wYm42MmtOVGVPWURQSkQzcEpENHVMQzA0eE1iM2phQmdpUXFPX0Rsb2l0TGp1Q0V4dWlSQmZOZURmdW1uZWZ5UV82MUZN?oc=5",
-      "published": "Tue, 22 Dec 2026 10:54:17 GMT"
-    },
-    {
-      "title": "Stock Market Update 22 December 2026: Sensex Fell Over 400 Pts; Nifty 50 Drops Close to 25,450 in Early Trading - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPTG5Rd1I4Zlh3MHVPN09VMHRLeWllQXlBUGZGS196bDdmM1RSSjhtS0pXNklXYXJucHVrb0RYT1NzSV80LUtKaDRVWXVYOXVwaXVpRks2QzJ2M1Q1ckVZdDlCLWRqRW03QXkwcktzWjJPc3BPM244WmFvNlA5T0Z1YzBwd2tyUWNzUzE5OGNzWVROQWZhNFdKRmtXTmdTTU0wQTdhSERQaEZ1eGNLRWpWSnNWU0Jrem1XUmtnVy1UX1hjNGZJaEtRa195LXZFNzVxYXN4dmstUi14bDFCUGNWbG5fZ0REdw?oc=5",
-      "published": "Tue, 22 Dec 2026 04:49:34 GMT"
     }
   ],
-  "last_updated": "2026-12-23 01:20 UTC"
+  "last_updated": "2026-12-23 07:32 UTC"
 }
