@@ -18,19 +18,13 @@
     "error": "single positional indexer is out-of-bounds"
   },
   "Dow Jones": {
-    "price": NaN,
-    "change": NaN,
-    "pct": NaN
+    "error": "single positional indexer is out-of-bounds"
   },
   "Nasdaq": {
-    "price": NaN,
-    "change": NaN,
-    "pct": NaN
+    "error": "single positional indexer is out-of-bounds"
   },
   "S&P 500": {
-    "price": NaN,
-    "change": NaN,
-    "pct": NaN
+    "error": "single positional indexer is out-of-bounds"
   },
   "Nikkei 225": {
     "error": "single positional indexer is out-of-bounds"
@@ -39,29 +33,29 @@
     "error": "single positional indexer is out-of-bounds"
   },
   "Crude Oil (Brent)": {
-    "price": 89.86,
-    "change": -4.04,
-    "pct": -4.3
+    "price": 88.18,
+    "change": -5.72,
+    "pct": -6.09
   },
   "Crude Oil (WTI)": {
-    "price": 83.18,
-    "change": -1.16,
-    "pct": -1.38
+    "price": 81.05,
+    "change": -3.29,
+    "pct": -3.9
   },
   "Gold": {
-    "price": 3613.2,
-    "change": 5.9,
-    "pct": 0.16
+    "price": 3596.1,
+    "change": -11.2,
+    "pct": -0.31
   },
   "Silver": {
-    "price": 41.38,
-    "change": 0.4,
-    "pct": 0.98
+    "price": 41.22,
+    "change": 0.25,
+    "pct": 0.61
   },
   "USD/INR": {
-    "price": 92.79,
-    "change": 0.41,
-    "pct": 0.45
+    "price": 92.83,
+    "change": 0.46,
+    "pct": 0.5
   },
   "Dollar Index": {
     "error": "single positional indexer is out-of-bounds"
@@ -76,9 +70,19 @@
       "published": "Wed, 23 Dec 2026 06:36:36 GMT"
     },
     {
+      "title": "Share Market Live, Share Market Today: Latest Share Market News, Share Market Live Updates on The Economic Times - The Economic Times",
+      "link": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBvU1A3YXdwdkdEeEhvQ1lLLVhhUk9sWUdXUFdDb1F4NjUxRDlnVDFkOUNjdFVjbTBBc09kNmNkRl9UbzkyOFVvbjIxYjFoMVQ3MUNJNGFmOA?oc=5",
+      "published": "Wed, 23 Dec 2026 11:56:02 GMT"
+    },
+    {
       "title": "Indian Stock Market Today: Sensex Drops 308 Points - Equitypandit",
       "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbEVGQ1JUaU5qeWU2OWFINllZRmE0R2p5Y2FlVnIyeW02YzZya2dNX3ZsREpZSDJsZEpJeG9HblYtYllYdmRMMUxtOXowdlo4Wk1ZS3Raa0xOSUFPcXZDN1JvWDJ2RzBucFI2cVh6YTJsdl84TWlQeTVqWmhoRjFXZVJvT1NDQQ?oc=5",
       "published": "Wed, 23 Dec 2026 04:57:00 GMT"
+    },
+    {
+      "title": "Pharma up 38%, railways down 30%: How 2026 split India\u2019s stock market - Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNS1FVzdncEFlNzRKMzR4Um1JbWFZVV9jbzJCU3dsT1UtUThCR19LVEVuSDBsa3NLV0ZfbHBJUi02TUtpYXF4WWE0bnVTVlBjcnVWd1M3bzdidnN6MkgwQm56bHBLaGI4ZWxOVWo3N3BTTTZuMDFWTkVrV2tjLW13ZWhWYzAtNXYxcjdsM3RiZ0JvaWNwZno3cHh2S0pVSUc4ZXdJZkQtWGQyTW10VmFRX0ttbk9JMTZ2elpMNlZ2NTUzR2ZsMk1BRWlwTWg3cXVSSE5Z?oc=5",
+      "published": "Wed, 23 Dec 2026 09:17:46 GMT"
     },
     {
       "title": "Stock market outlook today, Dec 23: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
@@ -86,19 +90,9 @@
       "published": "Wed, 23 Dec 2026 01:22:03 GMT"
     },
     {
-      "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows - cfo.economictimes.indiatimes.com",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWGc0MFNjazJvMVFyVEFqcGVqM0swVUc1OER1T2p2a3BIM1UtTkFxYnZGVkVlbXhVb2N2ZmtydEZCT1dwQlVzSzNFaGtBekVoNkw5WGFpRHZsYW1UVVFiT3VDSGNOcmNWOXJiRGlCZ1htcGdRS19qMmdYM3pLdDhzSXl6T3FZS0RWRENDMDVQYk9XbUZxeGg5Sm9oOXhNdHFWMlRUVHRtenQwTUs3OTk0M1dfeFdHQ1VLQW9NRXVSTXRvcERYMHJVcTNNS2J5YzNXLTc0X291MTJNaXhWY1EzSUdn0gHgAUFVX3lxTE9iSURmMjFsVDl4c0FBeDBhcUxqM1N2RUFPOTRieVBjQjZqQng2bmhURkJjejhWUlI1ckN3WEs3TTl5VVZfWmQ1SHlHN2tTam1QWTl1MnZFX0pScG14bXlna0Z4RlkyVXlVaEdkQWk3VWZBaHNNRlQxbkJ4Tnp3bEdpQ0Y2QjFNcU96a0xxX1JaTVd2dGd0OVRhekkwZWZRaVZyekNIOUVrVS1FVUxJdEdvRnhwSG9fTnVSbmlHUEJIS3Zmalp5SXd3eGNDRER0QlhmSlFBWlZOZENxN3ZOVjVz?oc=5",
-      "published": "Wed, 23 Dec 2026 07:01:52 GMT"
-    },
-    {
-      "title": "Indian shares subdued as oil rise dents sentiment - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5",
-      "published": "Wed, 23 Dec 2026 04:18:30 GMT"
-    },
-    {
-      "title": "Sensex Today Trades Lower | Nifty Below 25,450 | Tech Mahindra & Asian Paints Top Losers - Equitymaster",
-      "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQcnFHcjExS2RkQmdhUXExUHAxajhWYXRPMnVVVmNLVWtpYXNyMUNMWnUyNmRoel90bGVJd09EbjJrY3RfeHdrQzRTRXJwZm1ZR3ZIWTZGaXZoSDhQLWIzWG5pZVg1TVB1UlBHcW5HZHUySlkyWDNnREUzR3Z6bDhKc0dPUDBZRzhNY2pwNTA4cVQ1V09PUXQzdXlveFRodkFFYjlSV3ZJVEd0ZFFHalV4OVVxeDVIVzVyZVFrMXR0cl9PV242MExYUFV6WjZkMVN6a2FiLW8xcTdpaTVJMk4ycHh6QzRSSTVfcnJ4WERxTzk4TVBnNnZOZ1p5Snc0RzZxOVJZZm1CMVhuMzQyYy1ZWDNCdk9PMWJlNG5mZ3lqVW1Fa1diRGFyYWc5enZwM3c0RGFrczI5dDM4MUdIRXI2am5R?oc=5",
-      "published": "Wed, 23 Dec 2026 04:50:47 GMT"
+      "title": "Sensex Today Ends 134 Points Higher | Nifty Above 25,550 | Bosch Up 20% - Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMixAJBVV95cUxOTGhGY3g0ak1uWkk0TXdER1Q4VVl1bEsxX19Eb0JIUmFJT1ZaVG1pSWpZRlFjVFJ4TkRuNnc0VEpKVkFBQnIyc1VLd2R6S3BtaDE3UllsdGJUMVA4ZzhISjhyN3RhUTFIV19ULUszV0lkLWpJLWUwLVNobW1XNmpMTGdiOEkxZ0JiXzVscTMyRnBWQTgxbUlOTDUzbHg2bmlqeTU3TS1vU0QzWGlwOWNwcldscU12VlpZRy04SzF1c3NsRVBvRklMOVpwVERBNGxxaThPQWUwQ1JoekZMQzlQTDBpVklQZmtvMzRReG1KSjV1Ri1xa0tQUTVScnJoUkZlOHdPWGxTeFI4TnBPUDhiVmhrcGVnZGtNMmU4ZHVGMUlIdkVKcmpsbFpJd0ktTW91RjRBdkFCbDlvNzladXl0UlhWUW4?oc=5",
+      "published": "Wed, 23 Dec 2026 10:32:43 GMT"
     },
     {
       "title": "Rs 8 lakh crore wiped out in hours: Why is the Indian stock market crashing? - Firstpost",
@@ -106,10 +100,10 @@
       "published": "Tue, 22 Dec 2026 08:03:46 GMT"
     },
     {
-      "title": "Sensex tumbles 1,000 points: Why is stock market down today? - India Today",
-      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRnBQZ3dOXzk4RjFiU2EwUEFfblRfcFlabEZObnRVWlktelplX3Ffd3I5YzZyalc1bkdLbk45VHBOeDlJX2owZmc1bktLb05rM1ZHOEd6djFucS1GcFdqM2x0U1pYMFVlZGZRYXFzSDhuQXBObU9Hd3BRM1J2ZWpOZ1Q4YV9ZQ3h0cXdoQlUxaV83Zkx2TU1QUW04a3g4M2RWWWpFQ1NpcW1Odm5MRW1waThqaEN4bVBlZ2JtUmxDOEhPNXAyU1FtQloydV9rZ0V2emFfc0gyeVROVzlEdjVpbnEzYWJYYWpSSGdPRlNFSdIB9AFBVV95cUxOU3VQV19ISFRSRmJjWnAycUdnVDN4bTJMUk96cGNhaDVKQVVSTlRobU8tZkllWFgtWFlvSUswa0R2LTlDbnZvWWcyTE15Wm9rU3JXRWtiTWdfMGZLcUx5Y0VTSkFCZFhUYTN6RjNxdXZ3WjM4TmNHX1F5a29oS3Iwb0hodFl6R2g3TW5HTmpJVWNXdUc3WGpYLWhvQi1kU3V4NVp1R2tYVF9IZVc0ZndhSldxb29LckczcHB6OGJ1eHJsUWhpUDEyWDZLWllqS0hoNHE0RTdOVUJBY09OcWZldDFMS3FTa1MxbzVjd2lOV2VDMFRN?oc=5",
-      "published": "Tue, 22 Dec 2026 06:16:59 GMT"
+      "title": "Indian shares inch higher as oil retreat spurs reversal of intraday losses - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPc1Z0YVNNTGZkbXhHR3ZiYm1jNjdsSEJyNHB3eV93VjFyMlpvSlVuZnhZcXZpTnhMYTBlN0gzVmoteDRYUTQyY195X3ZFSURGWUtlOERkWWNTRXQwb3dJWHdRSDVPZGQ0LU1qLVpzeVVFZHJ2NjFUNHcxQkk5V0M2QjZfWV9NSWFHRzhHTHNvaEYybXpEUWl6ZVI2R3FJV1Bkdl81QXI2MTU?oc=5",
+      "published": "Wed, 23 Dec 2026 10:29:36 GMT"
     }
   ],
-  "last_updated": "2026-12-23 07:32 UTC"
+  "last_updated": "2026-12-23 15:11 UTC"
 }
