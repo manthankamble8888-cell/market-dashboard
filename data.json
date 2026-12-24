@@ -18,13 +18,19 @@
     "error": "single positional indexer is out-of-bounds"
   },
   "Dow Jones": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 50106.46,
+    "change": 325.23,
+    "pct": 0.65
   },
   "Nasdaq": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 25028.96,
+    "change": 282.98,
+    "pct": 1.14
   },
   "S&P 500": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 7378.44,
+    "change": 60.37,
+    "pct": 0.82
   },
   "Nikkei 225": {
     "error": "single positional indexer is out-of-bounds"
@@ -33,37 +39,44 @@
     "error": "single positional indexer is out-of-bounds"
   },
   "Crude Oil (Brent)": {
-    "price": 88.52,
-    "change": -5.38,
-    "pct": -5.73
+    "price": 88.29,
+    "change": -5.61,
+    "pct": -5.97
   },
   "Crude Oil (WTI)": {
-    "price": 81.42,
-    "change": -2.92,
-    "pct": -3.46
+    "price": 81.19,
+    "change": -3.15,
+    "pct": -3.73
   },
   "Gold": {
-    "price": 3631.6,
-    "change": 24.3,
+    "price": 3631.3,
+    "change": 24.0,
     "pct": 0.67
   },
   "Silver": {
-    "price": 42.02,
-    "change": 1.04,
-    "pct": 2.55
+    "price": 42.17,
+    "change": 1.2,
+    "pct": 2.92
   },
   "USD/INR": {
-    "price": 92.83,
-    "change": 0.46,
-    "pct": 0.5
+    "error": "single positional indexer is out-of-bounds"
   },
   "Dollar Index": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 106.35,
+    "change": 0.24,
+    "pct": 0.23
   },
   "US 10Y Yield": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 5.03,
+    "change": 0.02,
+    "pct": 0.34
   },
   "news": [
+    {
+      "title": "Stock market holidays 2027 India full list: Check NSE, BSE calendar for trading and non-trading days - Download PDF - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeXVDaG5tZkd1bElXMnZvdXMybjFCSVYwMjdTcjlzNU0wb3h0NHdzZU5lZ2gwSnlDVWZFanRzOF9wSVBSQU9neW9uVTZGaDZrbDdNME91d3hqUjBMcFFqajU4eUJQQW1YN29FRENZSDJKYzlWbDc1V09kTXE0UkhyZTBJWTZlVUx3M0FqSVk1dHVuck9IaHlFU3JjN0sydE5IcV9CV2g4NWFpLUZtVkpJeE1IN1Nza3BETTVxeUFXbTRMVVNub0NkeFVtVkY2UGRhYW1aV3ZMem5HdXhyRWc1NE9tZFB5Ny1ENzV2ZFlIQjlvdkdOTV9MaVdFQm1RenR4UDlDZjNRZjBvdlJpZ3fSAZMCQVVfeXFMUHNDb3FDNDl5RXdQQjJ3a3dzSnBSZHpCbUs0VElzbmtxLU9wRU12LS1wNmRTTXZJd2VQYk56a1V3R2JuakFpM3ZtdmNJbHJkUXpoeVNfWkJqV2ZyYWtjSGtYQnNUcWtHMk1xT3ROSF9YR3FYbHZqZ29VWmVNaEFrYW1KNHJnLUotX2JFU2l0RHVYSHpZdm9uRHNEMS1WYTA3bG1vN0pLUlh3QXhWYmhkTW5UbkE4d3dfQi1KenV4N0I3NGR6WGdxVk5yWDU5a3lxTXZ5UEN4YVJHZFE3R29PSUtySFlRamhfU05LaGhZbGZOX3JxdXU2UWdNQ3l3Y1NKcmZWbWxLS1RST0JYWS1DZUVtQms?oc=5",
+      "published": "Wed, 23 Dec 2026 11:14:42 GMT"
+    },
     {
       "title": "Stock Market Update 23 December 2026: Sensex Fell Over 150 Points; Nifty 50 Drops Close to 25,400 in Early Trading - Kotak Neo",
       "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONU42bXhQU0ZvYVZwQXFjYWZRcUxkYXVEM2F4Z2tyT0FhcG5SSXdGcFotcU9nQkhEM0RyOXRRejZhT1Y3WEpJS2VMYWJLelZCVkJLR05CZm42ZWxxT3BXajEtaGpsMnFYaDREYWNGZlhROXhKenEySk9XblZmYmZFNHpXd19kNUYwQmVUeHVYRktpSUptbGdWWGNFQlhMQzJkOWJ2SjJRR01RaW5veFhMUW5fNEZWa2JjSHJzck1Ockw1NDA3dUpCV2FvbHRxRG45T0lOZHZHSTdoczNKc0ZHS3cxbFNiQk9V?oc=5",
@@ -75,9 +88,9 @@
       "published": "Wed, 23 Dec 2026 04:57:00 GMT"
     },
     {
-      "title": "Stock market holidays 2027 India full list: Check NSE, BSE calendar for trading and non-trading days - Download PDF - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeXVDaG5tZkd1bElXMnZvdXMybjFCSVYwMjdTcjlzNU0wb3h0NHdzZU5lZ2gwSnlDVWZFanRzOF9wSVBSQU9neW9uVTZGaDZrbDdNME91d3hqUjBMcFFqajU4eUJQQW1YN29FRENZSDJKYzlWbDc1V09kTXE0UkhyZTBJWTZlVUx3M0FqSVk1dHVuck9IaHlFU3JjN0sydE5IcV9CV2g4NWFpLUZtVkpJeE1IN1Nza3BETTVxeUFXbTRMVVNub0NkeFVtVkY2UGRhYW1aV3ZMem5HdXhyRWc1NE9tZFB5Ny1ENzV2ZFlIQjlvdkdOTV9MaVdFQm1RenR4UDlDZjNRZjBvdlJpZ3fSAZMCQVVfeXFMUHNDb3FDNDl5RXdQQjJ3a3dzSnBSZHpCbUs0VElzbmtxLU9wRU12LS1wNmRTTXZJd2VQYk56a1V3R2JuakFpM3ZtdmNJbHJkUXpoeVNfWkJqV2ZyYWtjSGtYQnNUcWtHMk1xT3ROSF9YR3FYbHZqZ29VWmVNaEFrYW1KNHJnLUotX2JFU2l0RHVYSHpZdm9uRHNEMS1WYTA3bG1vN0pLUlh3QXhWYmhkTW5UbkE4d3dfQi1KenV4N0I3NGR6WGdxVk5yWDU5a3lxTXZ5UEN4YVJHZFE3R29PSUtySFlRamhfU05LaGhZbGZOX3JxdXU2UWdNQ3l3Y1NKcmZWbWxLS1RST0JYWS1DZUVtQms?oc=5",
-      "published": "Wed, 23 Dec 2026 11:14:42 GMT"
+      "title": "Rs 8 lakh crore wiped out in hours: Why is the Indian stock market crashing? - Firstpost",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbnRUb0N6SFBRQmVBSjZWVTNjT1FvM3FiQ2cwOEppQWQydmYtVTl6dVY4MHlMUE81Ulo5ODVDeXZDRjF4Y2lfeVRXLTVFWlRybUVtbGt6T0JHTGhaWk1tajhoZEdSRlMwNjZ6dTNHX1l6aEJMRW5wRXlubmhLbm1rZ3JRTUNwczVlbEUzbEY3X0hmdDhHbmoxcEV4LWJFWkJCVl9vb2xDNVVNZkJ00gGyAUFVX3lxTE1GTU5lQkVnQWZJMThyNmRvcWd1Z0FXMUFqcURTcHNMaFlkNlQ2VFBIUVF4SzUxcDlxSllJendOQkVhLXEyQ0pBNmZoTTc0MTVKak5pUG9CNVdaLWtpOWpSY0d1V1FPTUtHVHczRFRjT0ZpUjJTV2hmWGRZdnY5QWNrRWM0alBKdGw2eTlNQUF0T21VRlhrOVBEU1pDME1tUWl0ZTE0ZTdOSjdTdktYV1k2Q1E?oc=5",
+      "published": "Tue, 22 Dec 2026 08:03:46 GMT"
     },
     {
       "title": "RBI Overhauls Regime On Foreign Investment In Indian Corporate Debt Securities: Domestic Bond Market More Accessible To Global Investors - Legal 500",
@@ -90,20 +103,15 @@
       "published": "Wed, 23 Dec 2026 09:17:46 GMT"
     },
     {
-      "title": "Rs 8 lakh crore wiped out in hours: Why is the Indian stock market crashing? - Firstpost",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQbnRUb0N6SFBRQmVBSjZWVTNjT1FvM3FiQ2cwOEppQWQydmYtVTl6dVY4MHlMUE81Ulo5ODVDeXZDRjF4Y2lfeVRXLTVFWlRybUVtbGt6T0JHTGhaWk1tajhoZEdSRlMwNjZ6dTNHX1l6aEJMRW5wRXlubmhLbm1rZ3JRTUNwczVlbEUzbEY3X0hmdDhHbmoxcEV4LWJFWkJCVl9vb2xDNVVNZkJ00gGyAUFVX3lxTE1GTU5lQkVnQWZJMThyNmRvcWd1Z0FXMUFqcURTcHNMaFlkNlQ2VFBIUVF4SzUxcDlxSllJendOQkVhLXEyQ0pBNmZoTTc0MTVKak5pUG9CNVdaLWtpOWpSY0d1V1FPTUtHVHczRFRjT0ZpUjJTV2hmWGRZdnY5QWNrRWM0alBKdGw2eTlNQUF0T21VRlhrOVBEU1pDME1tUWl0ZTE0ZTdOSjdTdktYV1k2Q1E?oc=5",
-      "published": "Tue, 22 Dec 2026 08:03:46 GMT"
+      "title": "Sensex tumbles 1,000 points: Why is stock market down today? - India Today",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRnBQZ3dOXzk4RjFiU2EwUEFfblRfcFlabEZObnRVWlktelplX3Ffd3I5YzZyalc1bkdLbk45VHBOeDlJX2owZmc1bktLb05rM1ZHOEd6djFucS1GcFdqM2x0U1pYMFVlZGZRYXFzSDhuQXBObU9Hd3BRM1J2ZWpOZ1Q4YV9ZQ3h0cXdoQlUxaV83Zkx2TU1QUW04a3g4M2RWWWpFQ1NpcW1Odm5MRW1waThqaEN4bVBlZ2JtUmxDOEhPNXAyU1FtQloydV9rZ0V2emFfc0gyeVROVzlEdjVpbnEzYWJYYWpSSGdPRlNFSdIB9AFBVV95cUxOU3VQV19ISFRSRmJjWnAycUdnVDN4bTJMUk96cGNhaDVKQVVSTlRobU8tZkllWFgtWFlvSUswa0R2LTlDbnZvWWcyTE15Wm9rU3JXRWtiTWdfMGZLcUx5Y0VTSkFCZFhUYTN6RjNxdXZ3WjM4TmNHX1F5a29oS3Iwb0hodFl6R2g3TW5HTmpJVWNXdUc3WGpYLWhvQi1kU3V4NVp1R2tYVF9IZVc0ZndhSldxb29LckczcHB6OGJ1eHJsUWhpUDEyWDZLWllqS0hoNHE0RTdOVUJBY09OcWZldDFMS3FTa1MxbzVjd2lOV2VDMFRN?oc=5",
+      "published": "Tue, 22 Dec 2026 06:16:59 GMT"
     },
     {
-      "title": "Ahead of Market: 10 things that will decide stock market action on Thursday - The Economic Times",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQUnhyZ1hFZERCYjR3Vy04cnpSVmdOX0pmb2t2cHhtZXpmU3BaeGhWa3pZQ2czSUQ4ZFh4WmNTbV9iaUtpcWxLVk9zaC1hbnpTcGh0eTFsZ25DR0ZCdU9TVk1XczRoWjlMTWFya0RCX044YnU2eG16R2xXSkoyUFFPaXdXRl9fOUZXbjBhQmRVUUFVWmM4Vi1lMGJBSHZWSkxDdVNaQW1pdnJWWVBiYmRETXpUVS1LYUlPeVFmNHZUbl9fVFZSREJISjNCYXhzMUNqMXdDVEpkRFducl9VN2hyRjZB0gHnAUFVX3lxTE1NX0RxOU1rNDdseHoxa1FUdUh1OG9Ick9zQ2lvYlpMLVJnQl8xWmRIQnJXSDExZUxLUUhDbFFSdkdyZjBvemdIa194bGpnWW9ld1BINGlJTDhQU3ZiTE1EX3ZkY0N1eFhYc3U1TjZQX3VrUnBtb2RkUnI0dHpwcWNHWUpzc1Z5RlZOaUFsWlptY2RFeUpmdExHME5CQ0hFdjBneGkxR1IyTHhJdFRzdUNOZjFjaEFCS0VVMzhoUVJuYS1nZjM5NWRLZjZKaW1vcUc5SkdNVERpNGs3R3FESzBaV2NOV3lNbw?oc=5",
-      "published": "Wed, 23 Dec 2026 16:16:30 GMT"
-    },
-    {
-      "title": "Stock markets decline in early trade on elevated crude oil prices, foreign fund outflows - cfo.economictimes.indiatimes.com",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPWGc0MFNjazJvMVFyVEFqcGVqM0swVUc1OER1T2p2a3BIM1UtTkFxYnZGVkVlbXhVb2N2ZmtydEZCT1dwQlVzSzNFaGtBekVoNkw5WGFpRHZsYW1UVVFiT3VDSGNOcmNWOXJiRGlCZ1htcGdRS19qMmdYM3pLdDhzSXl6T3FZS0RWRENDMDVQYk9XbUZxeGg5Sm9oOXhNdHFWMlRUVHRtenQwTUs3OTk0M1dfeFdHQ1VLQW9NRXVSTXRvcERYMHJVcTNNS2J5YzNXLTc0X291MTJNaXhWY1EzSUdn0gHgAUFVX3lxTE9iSURmMjFsVDl4c0FBeDBhcUxqM1N2RUFPOTRieVBjQjZqQng2bmhURkJjejhWUlI1ckN3WEs3TTl5VVZfWmQ1SHlHN2tTam1QWTl1MnZFX0pScG14bXlna0Z4RlkyVXlVaEdkQWk3VWZBaHNNRlQxbkJ4Tnp3bEdpQ0Y2QjFNcU96a0xxX1JaTVd2dGd0OVRhekkwZWZRaVZyekNIOUVrVS1FVUxJdEdvRnhwSG9fTnVSbmlHUEJIS3Zmalp5SXd3eGNDRER0QlhmSlFBWlZOZENxN3ZOVjVz?oc=5",
-      "published": "Wed, 23 Dec 2026 07:01:52 GMT"
+      "title": "Stock Market LIVE Today: Nifty, Sensex Updates & Business News - NDTV Profit",
+      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
+      "published": "Wed, 23 Dec 2026 20:11:06 GMT"
     }
   ],
-  "last_updated": "2026-12-23 20:40 UTC"
+  "last_updated": "2026-12-24 00:48 UTC"
 }
