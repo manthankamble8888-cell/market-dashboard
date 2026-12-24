@@ -1,18 +1,28 @@
 {
   "Nifty 50": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 25315.65,
+    "change": -210.35,
+    "pct": -0.82
   },
   "Bank Nifty": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 62996.0,
+    "change": 5.5,
+    "pct": 0.01
   },
   "Sensex": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 82341.67,
+    "change": -623.66,
+    "pct": -0.75
   },
   "India VIX": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 13.26,
+    "change": 0.19,
+    "pct": 1.42
   },
   "Nifty IT": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 31695.5,
+    "change": -657.6,
+    "pct": -2.03
   },
   "Nifty Midcap": {
     "error": "single positional indexer is out-of-bounds"
@@ -33,38 +43,44 @@
     "pct": 0.82
   },
   "Nikkei 225": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 60615.39,
+    "change": 418.76,
+    "pct": 0.7
   },
   "Hang Seng": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 22697.41,
+    "change": 103.92,
+    "pct": 0.46
   },
   "Crude Oil (Brent)": {
-    "price": 88.29,
-    "change": -5.61,
-    "pct": -5.97
+    "price": 87.71,
+    "change": -2.94,
+    "pct": -3.24
   },
   "Crude Oil (WTI)": {
-    "price": 81.19,
-    "change": -3.15,
-    "pct": -3.73
+    "price": 80.79,
+    "change": -0.5,
+    "pct": -0.62
   },
   "Gold": {
-    "price": 3631.3,
-    "change": 24.0,
-    "pct": 0.67
+    "price": 3672.2,
+    "change": 53.6,
+    "pct": 1.48
   },
   "Silver": {
-    "price": 42.17,
-    "change": 1.2,
-    "pct": 2.92
+    "price": 42.72,
+    "change": 1.26,
+    "pct": 3.04
   },
   "USD/INR": {
-    "error": "single positional indexer is out-of-bounds"
+    "price": 92.82,
+    "change": 0.07,
+    "pct": 0.08
   },
   "Dollar Index": {
-    "price": 106.35,
-    "change": 0.24,
-    "pct": 0.23
+    "price": 106.25,
+    "change": -0.12,
+    "pct": -0.11
   },
   "US 10Y Yield": {
     "price": 5.03,
@@ -73,19 +89,29 @@
   },
   "news": [
     {
-      "title": "Stock market holidays 2027 India full list: Check NSE, BSE calendar for trading and non-trading days - Download PDF - Livemint",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNeXVDaG5tZkd1bElXMnZvdXMybjFCSVYwMjdTcjlzNU0wb3h0NHdzZU5lZ2gwSnlDVWZFanRzOF9wSVBSQU9neW9uVTZGaDZrbDdNME91d3hqUjBMcFFqajU4eUJQQW1YN29FRENZSDJKYzlWbDc1V09kTXE0UkhyZTBJWTZlVUx3M0FqSVk1dHVuck9IaHlFU3JjN0sydE5IcV9CV2g4NWFpLUZtVkpJeE1IN1Nza3BETTVxeUFXbTRMVVNub0NkeFVtVkY2UGRhYW1aV3ZMem5HdXhyRWc1NE9tZFB5Ny1ENzV2ZFlIQjlvdkdOTV9MaVdFQm1RenR4UDlDZjNRZjBvdlJpZ3fSAZMCQVVfeXFMUHNDb3FDNDl5RXdQQjJ3a3dzSnBSZHpCbUs0VElzbmtxLU9wRU12LS1wNmRTTXZJd2VQYk56a1V3R2JuakFpM3ZtdmNJbHJkUXpoeVNfWkJqV2ZyYWtjSGtYQnNUcWtHMk1xT3ROSF9YR3FYbHZqZ29VWmVNaEFrYW1KNHJnLUotX2JFU2l0RHVYSHpZdm9uRHNEMS1WYTA3bG1vN0pLUlh3QXhWYmhkTW5UbkE4d3dfQi1KenV4N0I3NGR6WGdxVk5yWDU5a3lxTXZ5UEN4YVJHZFE3R29PSUtySFlRamhfU05LaGhZbGZOX3JxdXU2UWdNQ3l3Y1NKcmZWbWxLS1RST0JYWS1DZUVtQms?oc=5",
-      "published": "Wed, 23 Dec 2026 11:14:42 GMT"
+      "title": "Carlsberg and Pernod chase growth in India with stock market listings - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTThFSUc3SjFPQXVZOS1rOVNva0pHVmpwWDdQQUloOG5Fb3RoTzlNOE9wcU9kR3NFUUItNWtmaWl0Wm5KX0dUb2xQR3lFMi0wZlMzV2hVZDhxTlRSMVlTNE9uM29ERmhxWEgtd1YwTkV5OTR5YjE1NG91VGsxOUNSaDA4MjQ?oc=5",
+      "published": "Thu, 24 Dec 2026 06:07:56 GMT"
     },
     {
-      "title": "Stock Market Update 23 December 2026: Sensex Fell Over 150 Points; Nifty 50 Drops Close to 25,400 in Early Trading - Kotak Neo",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxONU42bXhQU0ZvYVZwQXFjYWZRcUxkYXVEM2F4Z2tyT0FhcG5SSXdGcFotcU9nQkhEM0RyOXRRejZhT1Y3WEpJS2VMYWJLelZCVkJLR05CZm42ZWxxT3BXajEtaGpsMnFYaDREYWNGZlhROXhKenEySk9XblZmYmZFNHpXd19kNUYwQmVUeHVYRktpSUptbGdWWGNFQlhMQzJkOWJ2SjJRR01RaW5veFhMUW5fNEZWa2JjSHJzck1Ockw1NDA3dUpCV2FvbHRxRG45T0lOZHZHSTdoczNKc0ZHS3cxbFNiQk9V?oc=5",
-      "published": "Wed, 23 Dec 2026 05:37:40 GMT"
+      "title": "Stock market outlook today, Dec 24: Sensex, Nifty prediction-DJIA, S&P, NASDAQ, GIFT Nifty, Kospi, Nikkei, Taiwan cues - Livemint",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQM2Y2MkNZcC1lcDVLUkc2dE5Ocy1xcXRYb0EzdHVxenphS0tXa1NuUDdCbk1KbUduUGdoOUdlUDVMYUNnQ3U5eEd6Y2t0U0RDRnFvUHlFLWdZdmdwTUNfMXBRUkhJeGNyOTVJd3B0dVR3bXJxbS1VSGd2c1hQRGJidHptbkhybGRuaF8zWTRBckQ4dnI0SnlmZFN0VnFBLVFVcEFPVHVtOG5xWU1IbjlzbUdiWWNYbk1Pcnhta2VyV0RRVU04V0JRQ3JENmc2MjV5c3JaeEtXWDBLYVpCUG9tZmxGNERvLVpGOC1xSV9YVXVDWnQ3c1ZxN3Nya29iQmJOaW1lYdIBigJBVV95cUxNVmlRZmdSZG9wSGp5LVhZRU1fblh5SV94c0pxRWk5YUs5a0hqLTdoSlpUNmFPUzJxYm44N2F1MkVSbkZtNFBsUEZGMjlMVGpySi1vdGZDYUZRYjhDU1paY3RPWFVEODRtaFJZLWFFWC14SExQdmxoMWl5UkFfeWgtbkZZcjBKc05xMVlwemtldUUtaU0tX3k3S2tjVEthc2kzdVpDZ05icGRKekRwSjRqREJCd3Z5R3JyTFlLdUo2Vm5ycGUtMWlqNzNXZ0NjYlh4LUpDSnBjOGRWcmxBV3N2OTJ5TXNUSjJKY1A4VjBvRTFyN0NYakZSUnFFYkVBS3NLMWhIS1FXNW9Ddw?oc=5",
+      "published": "Thu, 24 Dec 2026 01:12:05 GMT"
     },
     {
-      "title": "Indian Stock Market Today: Sensex Drops 308 Points - Equitypandit",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbEVGQ1JUaU5qeWU2OWFINllZRmE0R2p5Y2FlVnIyeW02YzZya2dNX3ZsREpZSDJsZEpJeG9HblYtYllYdmRMMUxtOXowdlo4Wk1ZS3Raa0xOSUFPcXZDN1JvWDJ2RzBucFI2cVh6YTJsdl84TWlQeTVqWmhoRjFXZVJvT1NDQQ?oc=5",
-      "published": "Wed, 23 Dec 2026 04:57:00 GMT"
+      "title": "Carlsberg India enters public markets, shares soar 20% - ET Entrepreneur",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUmE0QUdoQTZuczV0azVFMDhLbDdUZl9aRXNmV2FkUmNyRXc3Z0t3eU5idHhsSjB5RllUNW9vRnJwOXlaQWE2aWxJeWtFZUdkTmJ0MXhLYkRXZVdQMkJGdkdoNXltS1FfSzdLTlVsdlZrSTBWVmtGNDlFZF84dHB2X29hNnlvTlUyQ3NXYS1MY1VrdTlSWGlnbXlPUFloenJqR0lQOVJtUlc4S2I1UWJRQ0VlbGlLVVR30gG-AUFVX3lxTE9YdTBBN2VtVk1EUklVc3Vqc0Z6bUI5eXM1YmpiVHl5UGgwbkgwMFBSWnJZWHRmakRlMHU3R0RqY1o2ckJ4ODJjNHk1MnhMZXk2UzNNTE15VUJYVklGbkNQY09qSjYydnBYdVlkcTFDWFhSQkJkOVdROTFVVlpJQTFCTk5vanBDbFk3cXBfWlJrOWsxNGhUeW1LRnRXTTBRQmUtT1prT2lLRXE4eWhRVXdwcUZmRGR3Wldwc3hhNlE?oc=5",
+      "published": "Thu, 24 Dec 2026 06:16:26 GMT"
+    },
+    {
+      "title": "Yes Bank Share Price in Focus as Japan's SMFG Plans to Raise Its Stake in the Company Beyond 25% to Expand Its Indian Operations - Kotak Neo",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxPYVNxclRjYnlDU3lISjlweThJdGZxd2wtV1BoMWpZZlBOdU5aX1ZJSzNVcldaWDF5YjdLMktYQk96bEh5RUxrUk82SzF5aDU2M00wNWJXbVRQUEpSXzREUllDbWpJSUt3MGk3Tk1Nc0RWQnRsaG1uM3RDaklYZmVDSEtRZ2tyZ05ocHVnalp2d1hUUFBxWUZzY0cwTXBBM2lFcExTQlBWci16dGhMY1pVS1kyVXhXQThoZGVxWnVwY0dyRlhDR0huemhrd1g1R3ZkeUZVZFRlaWtMQ3BlTEhOU3VkSmpoXzN3eEZraWZXcEZGeXNZaGVWby04U3U4YUhi?oc=5",
+      "published": "Thu, 24 Dec 2026 06:35:13 GMT"
+    },
+    {
+      "title": "Weak open for Indian stocks today? GIFT NIFTY futures signal gap-down opening on Dec 24; key things to track - Upstox",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPbnA0VUpqQlRzVnhlRkE2cmRNNU1vT0FTM1Z0Y3VWVEtwaTM2MjROLVRIVzBBdTA5Vm5KOU1mNkRXRkU3dENvdExpY2E1SHhBVEVmVFpnUjJSWFhWVjN0NXphSGJiU0hsWUItWWpMSEhrVllfN0ZoMmhGc1BKaDJCdWlHQzFibEMtZlVMaFNaUzhOOUs3RlU0S211NGsyM0dXd2h5S2NoM0I0c0VuOUViQW5vUWhZNkkteTVNdVdhOTF4cmpEbVdNcTlxWml2alVXa1JjaHRzZWJfUkNzZ2wyYkhCVmxLM0pPcHNMX0l3cDFucTRDeHczMg?oc=5",
+      "published": "Thu, 24 Dec 2026 01:54:01 GMT"
     },
     {
       "title": "Rs 8 lakh crore wiped out in hours: Why is the Indian stock market crashing? - Firstpost",
@@ -93,25 +119,15 @@
       "published": "Tue, 22 Dec 2026 08:03:46 GMT"
     },
     {
-      "title": "RBI Overhauls Regime On Foreign Investment In Indian Corporate Debt Securities: Domestic Bond Market More Accessible To Global Investors - Legal 500",
-      "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxNZ1czc2dwZTRydnB1QXlVYm45X0lwYmJQOFdIblpSN1lCLW1BTmNiMGdIR2V0Qnp6R0dfaU1KVXhzam9qR3JHaklmc1k4LXF5MmNoRkM0bHRHVjNOWVFLcERVMVV0Tm5kQkt4RUpDYjdrSzJqNTBRWmlEamhqNHFPMXV6TGFWMFFzcmpUdlEzRmpacHlGR0h4cDJIRFBJeU5ocTYtWVh6MXJCQlVJTEtTTDFtdlR1NS1ianIzNmVhTzVOS2Z5T2lZejExLTh0dEJmaVVWZjJzajZRbmJBaGdVWDVmVkI5azd4UDZLT2NfcDBxbHg3TFZBa1V4cGkydUFfSUcycW4wNlIyVGJNbV9OdkYwS2FxUlJsbVIwVVlYZzhQcnJiWXZYSkdNTVU?oc=5",
-      "published": "Wed, 23 Dec 2026 19:23:30 GMT"
-    },
-    {
-      "title": "Pharma up 38%, railways down 30%: How 2026 split India\u2019s stock market - Upstox",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPNS1FVzdncEFlNzRKMzR4Um1JbWFZVV9jbzJCU3dsT1UtUThCR19LVEVuSDBsa3NLV0ZfbHBJUi02TUtpYXF4WWE0bnVTVlBjcnVWd1M3bzdidnN6MkgwQm56bHBLaGI4ZWxOVWo3N3BTTTZuMDFWTkVrV2tjLW13ZWhWYzAtNXYxcjdsM3RiZ0JvaWNwZno3cHh2S0pVSUc4ZXdJZkQtWGQyTW10VmFRX0ttbk9JMTZ2elpMNlZ2NTUzR2ZsMk1BRWlwTWg3cXVSSE5Z?oc=5",
-      "published": "Wed, 23 Dec 2026 09:17:46 GMT"
-    },
-    {
       "title": "Sensex tumbles 1,000 points: Why is stock market down today? - India Today",
       "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPRnBQZ3dOXzk4RjFiU2EwUEFfblRfcFlabEZObnRVWlktelplX3Ffd3I5YzZyalc1bkdLbk45VHBOeDlJX2owZmc1bktLb05rM1ZHOEd6djFucS1GcFdqM2x0U1pYMFVlZGZRYXFzSDhuQXBObU9Hd3BRM1J2ZWpOZ1Q4YV9ZQ3h0cXdoQlUxaV83Zkx2TU1QUW04a3g4M2RWWWpFQ1NpcW1Odm5MRW1waThqaEN4bVBlZ2JtUmxDOEhPNXAyU1FtQloydV9rZ0V2emFfc0gyeVROVzlEdjVpbnEzYWJYYWpSSGdPRlNFSdIB9AFBVV95cUxOU3VQV19ISFRSRmJjWnAycUdnVDN4bTJMUk96cGNhaDVKQVVSTlRobU8tZkllWFgtWFlvSUswa0R2LTlDbnZvWWcyTE15Wm9rU3JXRWtiTWdfMGZLcUx5Y0VTSkFCZFhUYTN6RjNxdXZ3WjM4TmNHX1F5a29oS3Iwb0hodFl6R2g3TW5HTmpJVWNXdUc3WGpYLWhvQi1kU3V4NVp1R2tYVF9IZVc0ZndhSldxb29LckczcHB6OGJ1eHJsUWhpUDEyWDZLWllqS0hoNHE0RTdOVUJBY09OcWZldDFMS3FTa1MxbzVjd2lOV2VDMFRN?oc=5",
       "published": "Tue, 22 Dec 2026 06:16:59 GMT"
     },
     {
-      "title": "Stock Market LIVE Today: Nifty, Sensex Updates & Business News - NDTV Profit",
-      "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE4tNm5pUjkzYi15SHdrYW5vd3J1OGF1ZmVUdmtDd3J5am1FVk42UGY2R1B6WjcwcGpHMzBrVnh2b3BTSmRvMlViLThB?oc=5",
-      "published": "Wed, 23 Dec 2026 20:11:06 GMT"
+      "title": "Lloyds Metals Expands Global Mining Through Panguna Project | Indo Tech Transformers Secures Major Transformer Supply Deal | Top Buzzing Stocks Today - Equitymaster",
+      "link": "https://news.google.com/rss/articles/CBMilgNBVV95cUxPTjgzTWtjcUs1TmF5TmVYLTFpS3IwRnRRMUFaaHhRR0NBRXo5dE1fb0RYUGhTdnBPUkJKVTMxcWJhekRmQUxveWJ4VDFJbVBnZWJlSWJiRVl5WWhRbTMzUGsyb2xGWXo5dVIxQWdyWVF1M0V0cW5tQmw4OV9fRmdBV1ZrdkF6MFdTNk80czJrcV8wc2RWVFVKZDBNMWZmOTJJNmdfQUJCLV85VG4tM1RfdHlfbVNFdkZVMHR0OW5fX3JxWmJKa1BJc21VZVpLS1JMTEsyNUV3clptNE1neG85ejVhRFA4bzMxVUFWUjhHRHozSlBPa21tTzFKOU44eHVCU1ZSZVZXcER3ZmI4RkxRQ1ZpMVYxMUZmR1A0M2FGNkFoQzFGWGRpekVta3VrS2duTDZBZk1tSHcwcUtsLTB0UzRmQl85eVpoMUJZckpxclFhNS1uTmY4ZldBZ3pQMzlRWHpyTFhUMEJLcUlGX2NJODJvYlVwLXN6TzQtTXpvX0ZtMWZsRDl0WVZBLTdFaDh5V1I0TjBR?oc=5",
+      "published": "Thu, 24 Dec 2026 00:30:00 GMT"
     }
   ],
-  "last_updated": "2026-12-24 00:48 UTC"
+  "last_updated": "2026-12-24 06:57 UTC"
 }
